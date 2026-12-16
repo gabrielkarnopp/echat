@@ -1,0 +1,186 @@
+{
+  "dims": [
+    { "id": "aprendizado", "nome": "Aprendizado" },
+    { "id": "eficiencia", "nome": "Eficiência" },
+    { "id": "profundidade", "nome": "Profundidade" },
+    { "id": "clareza", "nome": "Clareza" },
+    { "id": "rastreabilidade", "nome": "Rastreabilidade" }
+  ],
+  "personas": [
+    {
+      "id": "ana",
+      "nome": "Ana Paula",
+      "avatar": "A",
+      "cor": "#139661",
+      "papel": "Iniciante, 6 meses de casa",
+      "contexto": "Cenário: pedir ajuda a um colega sobre um procedimento, abrindo uma conversa direta, sem conhecer bem a operação. Notebook 1366×768.",
+      "notas": { "aprendizado": 3, "eficiencia": 3, "profundidade": 2, "clareza": 2, "rastreabilidade": 3 },
+      "gostou": [
+        "As três abas (Conversa direta, Grupo, Canal) deixam claro o que posso criar, e a pessoa escolhida fica com borda e fundo azuis.",
+        "Quando busco um nome que não existe aparece \"Nenhum usuário encontrado\"; não fico olhando uma lista vazia sem saber o que houve."
+      ],
+      "problemas": [
+        { "sev": "A", "txt": "O botão \"Selecionar\" fica cinza e não diz por quê. Eu escolho a pessoa, mas no começo não sei se é preciso escolher, confirmar ou preencher mais alguma coisa." },
+        { "sev": "M", "txt": "\"Gerente\" no cabeçalho da lista e \"Registro(s) por página: 8\" têm setinha, parecem clicáveis e não fazem nada. Gasto cliques tentando entender." },
+        { "sev": "M", "txt": "O botão do balão com \"+\" é pequeno (24px), sem texto e sem dica ao focar. Eu não sabia que era o jeito de criar conversa." },
+        { "sev": "B", "txt": "O texto \"Buscar por usuários\" é cinza claro demais; no monitor do call center quase não leio." }
+      ],
+      "frase": "Se o botão está apagado, me diga o que falta. Eu não quero adivinhar com o cliente esperando."
+    },
+    {
+      "id": "marcos",
+      "nome": "Marcos",
+      "avatar": "M",
+      "cor": "#304A64",
+      "papel": "Atendente pleno, 5 anos",
+      "contexto": "Cenário: abrir conversa com um colega o mais rápido possível, várias vezes por turno, só com o teclado quando dá. Notebook 1366×768.",
+      "notas": { "aprendizado": 4, "eficiencia": 2, "profundidade": 2, "clareza": 3, "rastreabilidade": 3 },
+      "gostou": [
+        "A busca filtra na hora e \"ana\" deixa uma única pessoa na lista.",
+        "O foco não escapa do modal: com Tab eu percorro 13 paradas e volto ao início sem cair na página de trás.",
+        "Se a pessoa já tem conversa, o código abre a existente em vez de duplicar (confirmado por leitura do código)."
+      ],
+      "problemas": [
+        { "sev": "A", "txt": "No notebook o modal tem 736px de altura e a área útil mostra 528 de 780px na conversa direta. A paginação some e, em grupo e canal, só 37% do formulário aparece (528 de 1424px)." },
+        { "sev": "M", "txt": "São três cliques para falar com alguém (balão, pessoa, \"Selecionar\"). Duplo clique e Enter na linha não confirmam, Ctrl+K não abre o modal e o foco inicial não vai para a busca." },
+        { "sev": "M", "txt": "Ao abrir, o foco fica no contêiner do modal (role \"presentation\"), não no campo de busca. Preciso de três Tabs antes de digitar." },
+        { "sev": "B", "txt": "As setas ←/→ movem o foco entre as abas, mas só Enter troca. Eu esperava que a seta já trocasse." }
+      ],
+      "frase": "Eu quero abrir, digitar o nome, Enter e estar falando. Hoje isso é pegar o mouse três vezes."
+    },
+    {
+      "id": "ricardo",
+      "nome": "Ricardo",
+      "avatar": "R",
+      "cor": "#C48A00",
+      "papel": "Especialista técnico N2, 8 anos",
+      "contexto": "Cenário: abrir um canal para uma queda de fibra na Zona Sul, com descrição do incidente, privado, e chamar a equipe técnica certa. Notebook 1366×768.",
+      "notas": { "aprendizado": 3, "eficiencia": 3, "profundidade": 2, "clareza": 3, "rastreabilidade": 1 },
+      "gostou": [
+        "O canal tem nome, descrição e o interruptor Público/privado com texto explicando onde ele aparece. É o mínimo que preciso para um incidente.",
+        "Criei o canal e fui direto para ele, com o item no topo da lista e a descrição como prévia. Não preciso procurar o canal que acabei de criar.",
+        "O rótulo do campo muda para \"Nome do canal\" quando estou na aba Canal; não preciso adivinhar o que estou criando."
+      ],
+      "problemas": [
+        { "sev": "A", "txt": "Criei o canal \"Queda de fibra - Zona Sul\" com 2 pessoas e o cabeçalho mostrou \"7 membros\". A lista de membros é uma padrão, não a que escolhi. Não dá para confiar em quem está no incidente." },
+        { "sev": "M", "txt": "A lista só traz nome e avatar. Sem cargo, setor ou se a pessoa está online, não sei quem é da fibra e quem é do comercial." },
+        { "sev": "M", "txt": "\"Onde\" é um seletor com uma única opção (\"Grupo Voalle\"). Parece decisão minha e não é." },
+        { "sev": "M", "txt": "Digitei o nome, marquei as pessoas, apertei Esc sem querer e tudo sumiu; ao reabrir o formulário veio vazio, sem confirmação." }
+      ],
+      "frase": "Em incidente eu preciso saber exatamente quem está no canal. \"7 membros\" quando eu chamei 2 é pior que não mostrar nada."
+    },
+    {
+      "id": "patricia",
+      "nome": "Patrícia",
+      "avatar": "P",
+      "cor": "#B04A8F",
+      "papel": "Atendente sênior de retenção, 7 anos",
+      "contexto": "Cenário: montar um grupo \"Retenção Sul\" com três colegas para tratar um cliente que quer cancelar, e depois conseguir achar o que foi combinado. Notebook 1366×768.",
+      "notas": { "aprendizado": 3, "eficiencia": 3, "profundidade": 2, "clareza": 3, "rastreabilidade": 1 },
+      "gostou": [
+        "Dá para marcar várias pessoas com checkbox e existe \"selecionar todos\" no cabeçalho da lista.",
+        "O grupo tem nome e descrição; consigo registrar o motivo do grupo logo na criação."
+      ],
+      "problemas": [
+        { "sev": "A", "txt": "O grupo criado não mostra as pessoas que escolhi (\"7 membros\" no cabeçalho). Se eu não consigo conferir quem entrou, não registro nada ali." },
+        { "sev": "M", "txt": "Em grupo e canal não há contador nem chips de quem eu marquei. Só vejo as caixinhas na lista, que pode ter rolado para fora da tela." },
+        { "sev": "M", "txt": "Troquei de Grupo para Canal e voltei: o nome continuou lá, mas as pessoas marcadas sumiram. O formulário se comporta pela metade." },
+        { "sev": "B", "txt": "O botão final se chama \"Selecionar\", mas o que faço é criar o grupo. \"Criar grupo\" diria o que acontece." }
+      ],
+      "frase": "Eu crio o grupo para registrar uma negociação. Se o grupo não guarda quem participa, ele não serve de registro."
+    }
+  ],
+  "problemas": [
+    {
+      "sev": "A",
+      "titulo": "Grupo ou canal criado mostra membros que não são os escolhidos",
+      "quem": "Ricardo, Patrícia, Marcos",
+      "evidencia": "Canal criado com 2 pessoas apareceu com \"7 membros\" (captura 09). O painel de detalhes lê CHAT_GROUPS[id] ?? CHAT_GROUP_DEFAULT e o payload do modal (users, description, isPublic) não é guardado no contato criado.",
+      "sugestao": "Guardar members, description e isPublic no contato criado (useChatPanel.handleCreateConversation) e fazer useChatGroupDetails ler esses dados antes do padrão. Incluir o criador como dono."
+    },
+    {
+      "sev": "A",
+      "titulo": "No notebook o formulário de grupo e canal quase não cabe",
+      "quem": "Marcos, Ana, Ricardo",
+      "evidencia": "A 1366×768 o modal tem 736px e a área rolável mostra 528px de 1424px no grupo e de 1486px no canal (37% e 36%); a lista de usuários mostra 1 linha. Na conversa direta a paginação fica fora da área visível (528 de 780px). A 1920×1080 cabe tudo.",
+      "sugestao": "Deixar nome, descrição e busca em layout mais compacto (Onde + Nome na mesma linha já existe), limitar a lista de usuários a uma altura com rolagem própria e manter busca e total sempre visíveis. Prender paginação no rodapé da lista."
+    },
+    {
+      "sev": "A",
+      "titulo": "O botão \"Selecionar\" desabilitado não explica o que falta",
+      "quem": "Ana, Marcos",
+      "evidencia": "Botão desabilitado sem title, sem aria-describedby e sem texto de apoio (o contêiner só traz \"Cancelar Selecionar\"). Captura 06.",
+      "sugestao": "Mostrar ao lado do botão o que falta (\"Escolha uma pessoa\", \"Dê um nome ao grupo\") ligado por aria-describedby, e renomear o botão para a ação real (\"Iniciar conversa\", \"Criar grupo\", \"Criar canal\")."
+    },
+    {
+      "sev": "M",
+      "titulo": "Esc ou clique fora descartam o formulário sem avisar",
+      "quem": "Ricardo, Patrícia",
+      "evidencia": "Com nome e pessoas preenchidos, Esc fecha o modal sem confirmação e ao reabrir o nome volta vazio.",
+      "sugestao": "Se houver dados preenchidos, pedir confirmação inline (\"Descartar o grupo?\"), no mesmo estilo de confirmação sem modal que o Service Center já usa."
+    },
+    {
+      "sev": "M",
+      "titulo": "Trocar de aba mantém o nome e apaga as pessoas marcadas",
+      "quem": "Patrícia, Ricardo",
+      "evidencia": "Grupo com nome \"Retenção Sul\" e 3 pessoas; ao ir para Canal e voltar, o nome continua e as 3 seleções passam a 0.",
+      "sugestao": "Manter a seleção ao alternar entre Grupo e Canal, e limpá-la só ao entrar ou sair da Conversa direta (que aceita uma pessoa)."
+    },
+    {
+      "sev": "M",
+      "titulo": "Sem contador nem resumo dos selecionados em grupo e canal",
+      "quem": "Patrícia, Ana",
+      "evidencia": "O texto \"N registros selecionados\" só existe na conversa direta. Grupo e canal não têm contador nem chips; a seleção pode estar fora da área visível.",
+      "sugestao": "Mostrar \"3 pessoas selecionadas\" junto da busca, com chips removíveis, ou fixar o contador na linha da paginação."
+    },
+    {
+      "sev": "M",
+      "titulo": "Começar uma conversa direta pede três cliques e não tem atalho",
+      "quem": "Marcos",
+      "evidencia": "Duplo clique na linha e Enter não confirmam; Ctrl+K não abre o modal; o foco inicial fica no contêiner (role \"presentation\") e só chega à busca no terceiro Tab.",
+      "sugestao": "Foco inicial no campo de busca, Enter na pessoa destacada confirma na conversa direta, duplo clique também, e um atalho global para abrir (por exemplo Ctrl+Alt+N)."
+    },
+    {
+      "sev": "M",
+      "titulo": "Controles com cara de ativos que não fazem nada",
+      "quem": "Ana, Ricardo",
+      "evidencia": "O cabeçalho \"Gerente\" e \"Registro(s) por página: 8\" têm seta, são div sem role e cursor padrão; \"Onde\" tem 1 só opção. \"Gerente\" nem corresponde ao conteúdo (a lista tem todos os usuários).",
+      "sugestao": "Trocar o título da coluna por \"Pessoas\", remover as setas sem função (ou torná-las ordenação e seletor reais) e esconder \"Onde\" enquanto houver um só contexto."
+    },
+    {
+      "sev": "M",
+      "titulo": "A lista de pessoas não traz cargo, setor nem presença",
+      "quem": "Ricardo, Patrícia",
+      "evidencia": "Cada linha mostra apenas avatar e nome. Para montar um canal técnico não há como filtrar quem é da fibra.",
+      "sugestao": "Incluir cargo/setor e ponto de presença na linha e um filtro por setor ao lado da busca."
+    },
+    {
+      "sev": "B",
+      "titulo": "Botão de entrada pequeno, sem dica visível",
+      "quem": "Ana",
+      "evidencia": "O balão com \"+\" mede 24×24px, tem aria-label \"Nova conversa\" mas não mostra tooltip ao receber foco.",
+      "sugestao": "Aumentar a área de clique para 40px e usar o Tooltip do tema (já definido em echatTheme) com \"Nova conversa\"."
+    },
+    {
+      "sev": "B",
+      "titulo": "Placeholder de busca com contraste baixo",
+      "quem": "Ana",
+      "evidencia": "\"Buscar por usuários\" usa #9E9E9E sobre branco: 2,68:1 (mínimo 4,5:1).",
+      "sugestao": "Escurecer o placeholder para algo como #757575 (4,6:1) no modal, mantendo o token do tema."
+    },
+    {
+      "sev": "B",
+      "titulo": "Setas não trocam de aba e o botão final não diz o que faz",
+      "quem": "Marcos, Patrícia",
+      "evidencia": "ArrowRight na aba \"Conversa direta\" move o foco, mas aria-selected da aba \"Grupo\" continua false. O botão de confirmação se chama \"Selecionar\" nas três abas.",
+      "sugestao": "Ativar a aba ao receber foco (selectionFollowsFocus) e nomear o botão por aba."
+    }
+  ],
+  "funciona": [
+    "As três abas (Conversa direta, Grupo, Canal) deixam claro o que pode ser criado, e a pessoa escolhida na conversa direta fica destacada em azul.",
+    "O foco fica preso dentro do modal: 13 paradas de Tab e o ciclo fecha sem sair para a página.",
+    "A busca filtra na hora, e sem resultado mostra \"Nenhum usuário encontrado\".",
+    "Criar canal ou grupo leva direto à conversa, com o item no topo da lista e a descrição como prévia.",
+    "A 1920×1080 a conversa direta cabe inteira sem rolagem (modal de 988px em 1080px, paginação visível)."
+  ]
+}

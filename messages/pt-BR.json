@@ -1,0 +1,294 @@
+{
+  "home": {
+    "logo": "LOGO",
+    "logoClient": "CLIENTE",
+    "workspace": "Workspace",
+    "welcome": "Bem-vindo(a),",
+    "userName": "Ronaldo Santos",
+    "tabs": {
+      "widgets": "Widgets",
+      "activities": "Atividades",
+      "agenda": "Agenda",
+      "echat": "eChat",
+      "email": "E-mail"
+    },
+    "openChat": "Abrir eChat",
+    "mobilePreview": "Ver o eChat no celular",
+    "status": {
+      "late": "Atrasadas",
+      "today": "Para hoje",
+      "onTime": "Em dia"
+    },
+    "timeline": {
+      "title": "Minha timeline"
+    },
+    "widgets": {
+      "myActivities": "Minhas atividades",
+      "receivedDemands": "Demandas recebidas",
+      "myProtocols": "Meus protocolos",
+      "createdDemands": "Demandas criadas por mim"
+    },
+    "performance": {
+      "title": "Meu desempenho",
+      "period": "Março 2024",
+      "today": "Hoje",
+      "week": "Semana",
+      "month": "Mês",
+      "updated": "Última atualização",
+      "updatedAt": "hoje às 9h 34min"
+    },
+    "disconnect": {
+      "title": "Motivos de desconexão"
+    }
+  },
+  "chat": {
+    "title": "eChat",
+    "logoAlt": "echat",
+    "search": "Buscar pessoas e mensagens",
+    "notice": {
+      "archived": "Conversa arquivada",
+      "unarchived": "Conversa desarquivada",
+      "muted": "Conversa silenciada",
+      "unmuted": "Notificações reativadas",
+      "undo": "Desfazer"
+    },
+    "expand": "Expandir painel",
+    "collapse": "Recolher painel",
+    "newConversation": "Nova conversa",
+    "newChat": {
+      "title": "Nova conversa",
+      "close": "Fechar",
+      "tabs": {
+        "direct": "Conversa direta",
+        "group": "Grupo",
+        "channel": "Canal"
+      },
+      "searchUsers": "Buscar por usuários",
+      "peopleColumn": "Usuários",
+      "allSectors": "Todos os setores",
+      "sectorFilter": "Filtrar por setor",
+      "selectAll": "Selecionar todos os usuários",
+      "selectUser": "Selecionar {name}",
+      "removeUser": "Remover {name}",
+      "selectedList": "{count, plural, one {# selecionado} other {# selecionados}}",
+      "where": "Contexto",
+      "groupName": "Nome do grupo",
+      "channelName": "Nome do canal",
+      "namePlaceholder": "Inserir nome",
+      "description": "Descrição",
+      "descriptionPlaceholder": "Digite uma descrição...",
+      "public": "Público: aparece em Explorar canais de {context}",
+      "noUsers": "Nenhum usuário encontrado",
+      "online": "Online",
+      "selected": "{count, plural, one {# registro selecionado} other {# registros selecionados}}",
+      "perPage": "Registro(s) por página: {size}",
+      "range": "{from}-{to} de {total} registros",
+      "previous": "Voltar",
+      "next": "Avançar",
+      "cancel": "Cancelar",
+      "confirm": {
+        "direct": "Iniciar conversa",
+        "group": "Criar grupo",
+        "channel": "Criar canal"
+      },
+      "hint": {
+        "pickPerson": "Escolha uma pessoa para conversar.",
+        "name": "Dê um nome para continuar.",
+        "pickMembers": "Escolha ao menos uma pessoa."
+      },
+      "discard": {
+        "title": "Descartar conversa?",
+        "question": "O que você preencheu será perdido.",
+        "keep": "Continuar editando",
+        "confirm": "Descartar"
+      }
+    },
+    "moreOptions": "Mais opções",
+    "statusOnline": "Online",
+    "statusOffline": "Offline",
+    "searchInConversation": "Buscar na conversa",
+    "messageActions": {
+      "pin": "Fixar mensagem",
+      "unpin": "Desafixar mensagem",
+      "label": "Ações da mensagem",
+      "addReaction": "Adicionar reação",
+      "reply": "Responder",
+      "thread": "Responder em thread",
+      "favorite": "Favoritar",
+      "forward": "Encaminhar",
+      "unfavorite": "Remover dos favoritos",
+      "react": "Reagir com {emoji}",
+      "comingSoon": "Em breve"
+    },
+    "groupDetails": {
+      "title": "Detalhes do grupo",
+      "close": "Fechar",
+      "context": "Contexto",
+      "people": "Pessoas - {count}",
+      "membersCount": "{count} membros",
+      "owner": "Dono",
+      "member": "Membro",
+      "you": "(você)"
+    },
+    "threadPanel": {
+      "title": "Thread",
+      "close": "Fechar",
+      "alsoSendToChannel": "Também enviar no canal",
+      "replyCount": "{count} respostas",
+      "replyCountOne": "1 resposta"
+    },
+    "composer": {
+      "sendHint": "Enviar (Enter). Shift+Enter quebra a linha",
+      "attach": "Anexar arquivo",
+      "format": "Formatação",
+      "emoji": "Emoji",
+      "mention": "Mencionar",
+      "protocol": "Marcar protocolo (ex.: #12345)",
+      "dictate": "Ditar",
+      "record": "Gravar áudio",
+      "replyingTo": "Respondendo a {name}",
+      "cancelReply": "Cancelar resposta",
+      "mentionList": "Pessoas para mencionar",
+      "protocolList": "Protocolos para marcar",
+      "noMention": "Nenhuma pessoa encontrada",
+      "noProtocol": "Nenhum protocolo encontrado",
+      "comingSoon": "Em breve",
+      "emojiList": "Emojis"
+    },
+    "changePanel": "Alterar painel lateral",
+    "menu": {
+      "title": "Painel lateral",
+      "userData": "Dados do usuário",
+      "conversationData": "Dados da conversa",
+      "topics": "Tópicos",
+      "files": "Arquivos",
+      "pinned": "Mensagens fixadas"
+    },
+    "filesPanel": {
+      "title": "Arquivos",
+      "placeholder": "Pesquisar arquivos",
+      "close": "Fechar",
+      "empty": "Nenhum resultado encontrado",
+      "types": {
+        "all": "Todos",
+        "images": "Imagens",
+        "documents": "Documentos",
+        "videos": "Vídeos"
+      }
+    },
+    "topicsPanel": {
+      "title": "Tópicos",
+      "placeholder": "Pesquisar tópicos",
+      "close": "Fechar",
+      "empty": "Nenhum resultado encontrado",
+      "replies": "{count} respostas"
+    },
+    "pinnedPanel": {
+      "title": "Mensagens fixadas",
+      "placeholder": "Pesquisar mensagens fixadas",
+      "close": "Fechar",
+      "empty": "Nenhum resultado encontrado"
+    },
+    "searchPanel": {
+      "title": "Pesquisar mensagens",
+      "placeholder": "Pesquisar mensagens",
+      "close": "Fechar",
+      "empty": "Nenhum resultado encontrado"
+    },
+    "profile": {
+      "title": "Informações do perfil",
+      "close": "Fechar",
+      "role": "Funções",
+      "username": "Nome de usuário",
+      "bio": "Biografia",
+      "localTime": "Hora local",
+      "lastLogin": "Último login",
+      "email": "E-mail",
+      "createdAt": "Criado em",
+      "empty": "Ainda não há informações deste contato."
+    },
+    "filters": {
+      "all": "Todas",
+      "unread": "Não lidas",
+      "mentions": "Menções"
+    },
+    "sections": {
+      "pinned": "Fixado",
+      "direct": "Diretas",
+      "channels": "Canais e Grupos"
+    },
+    "back": "Voltar",
+    "empty": "Sem mensagens ainda — diga olá!",
+    "apps": {
+      "echat": "eChat",
+      "elleven": "Elleven",
+      "explorar": "Explorar",
+      "arquivadas": "Arquivadas",
+      "favoritos": "Favoritos"
+    },
+    "mobile": {
+      "frame": "eChat no celular",
+      "tabs": {
+        "all": "Conversas",
+        "favorites": "Favoritos",
+        "archived": "Arquivadas"
+      }
+    },
+    "userName": "Davi Nascimento",
+    "userStatus": "Disponível",
+    "noConversationTitle": "Nenhuma conversa aberta",
+    "noConversationDescription": "Escolha uma conversa na lista ou comece uma nova.",
+    "placeholder": "Digite uma mensagem…",
+    "send": "Enviar",
+    "openInNew": "Abrir em nova janela",
+    "minimize": "Minimizar",
+    "close": "Fechar",
+    "resize": "Redimensionar chat",
+    "toolbar": {
+      "bold": "Negrito",
+      "italic": "Itálico",
+      "underline": "Sublinhado",
+      "alignLeft": "Alinhar à esquerda",
+      "alignCenter": "Centralizar",
+      "alignRight": "Alinhar à direita",
+      "justify": "Justificar",
+      "color": "Cor do texto",
+      "highlight": "Destacar",
+      "link": "Inserir link"
+    },
+    "listEmpty": "Nenhuma conversa encontrada",
+    "listEmptyArchived": "Nenhuma conversa arquivada",
+    "listEmptyFavorites": "Nenhuma conversa favorita",
+    "listItemMenu": {
+      "options": "Opções da conversa",
+      "open": "Abrir",
+      "pin": "Fixar no topo",
+      "unpin": "Desafixar do topo",
+      "markUnread": "Marcar como não lida",
+      "mute": "Silenciar",
+      "unmute": "Reativar notificações",
+      "archive": "Arquivar",
+      "unarchive": "Desarquivar"
+    },
+    "listMenu": {
+      "density": "Densidade",
+      "densityOptions": {
+        "spacious": "Espaçoso",
+        "default": "Padrão",
+        "compact": "Compacto"
+      },
+      "listing": "Listagem",
+      "listingOptions": {
+        "channelsFirst": "Canais e grupos no topo",
+        "unreadFirst": "Não lidas no topo"
+      }
+    },
+    "draftPrefix": "Rascunho:",
+    "mePrefix": "Você:",
+    "jumpToLatest": "Ir para a última mensagem",
+    "days": {
+      "today": "Hoje",
+      "yesterday": "Ontem"
+    }
+  }
+}

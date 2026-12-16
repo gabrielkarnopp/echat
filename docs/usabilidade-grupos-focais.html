@@ -1,0 +1,383 @@
+<title>Usabilidade eChat</title>
+<meta name="claude:search" content="Relatório de teste de usabilidade simulado do protótipo eChat com quatro grupos focais fictícios. Mostra grupos, taxa de sucesso por tarefa, achados priorizados por severidade, notas heurísticas de Nielsen e ordem de correção. Também chamado de relatório UX ou avaliação heurística.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<style>
+:root {
+  /* Layout: coluna única de leitura (max 980px), resumo no topo, matriz de tarefas e achados filtráveis abaixo. Tokens vindos do tema Voalle do projeto. */
+  --bg: #F6F8FA;
+  --surface: #FFFFFF;
+  --fg: #1B2B3C;
+  --muted: #5B6B7C;
+  --line: #E1E8EE;
+  --brand: #304A64;
+  --accent: #0094EE;
+  --sev4: #B3261E;
+  --sev3: #C2410C;
+  --sev2: #A16207;
+  --sev1: #5B6B7C;
+  --ok: #1B7F4B;
+  --warn: #A16207;
+  --bad: #B3261E;
+  --ok-bg: #E4F4EB;
+  --warn-bg: #FBF0D5;
+  --bad-bg: #FBE4E2;
+  --chip: #EAF0F5;
+  --font: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #101A24; --surface: #172431; --fg: #E6EDF4; --muted: #9AABBC; --line: #263646;
+    --brand: #9CC3EA; --accent: #4DB4F5;
+    --sev4: #FF8A80; --sev3: #FFA066; --sev2: #E8C15A; --sev1: #9AABBC;
+    --ok: #6FD39B; --warn: #E8C15A; --bad: #FF8A80;
+    --ok-bg: #153626; --warn-bg: #3A3014; --bad-bg: #40191A; --chip: #1F3040;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #101A24; --surface: #172431; --fg: #E6EDF4; --muted: #9AABBC; --line: #263646;
+  --brand: #9CC3EA; --accent: #4DB4F5;
+  --sev4: #FF8A80; --sev3: #FFA066; --sev2: #E8C15A; --sev1: #9AABBC;
+  --ok: #6FD39B; --warn: #E8C15A; --bad: #FF8A80;
+  --ok-bg: #153626; --warn-bg: #3A3014; --bad-bg: #40191A; --chip: #1F3040;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--fg); font-family: var(--font); font-size: 15px; line-height: 1.55; }
+.wrap { max-width: 980px; margin: 0 auto; padding-block: 32px 64px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: flex; flex-direction: column; gap: 40px; }
+h1, h2, h3 { margin: 0; line-height: 1.25; text-wrap: balance; }
+h1 { font-size: 30px; font-weight: 700; color: var(--brand); letter-spacing: -0.01em; }
+h2 { font-size: 20px; font-weight: 650; color: var(--brand); }
+h3 { font-size: 15px; font-weight: 600; }
+p { margin: 0; }
+.label { font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); font-weight: 600; }
+.meta { display: flex; flex-wrap: wrap; gap: 6px 20px; color: var(--muted); font-size: 13px; margin-top: 10px; }
+.notice { border: 1px solid var(--warn); background: var(--warn-bg); color: var(--fg); border-radius: 6px; padding: 12px 14px; font-size: 14px; }
+.notice strong { color: var(--warn); }
+section { display: flex; flex-direction: column; gap: 16px; min-width: 0; }
+.sub { color: var(--muted); font-size: 14px; max-width: 65ch; }
+
+/* resumo */
+.summary { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
+.stat { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 14px 16px; display: flex; flex-direction: column; gap: 2px; }
+.stat b { font-size: 28px; font-weight: 700; font-variant-numeric: tabular-nums; color: var(--brand); line-height: 1.1; }
+.stat span { font-size: 13px; color: var(--muted); }
+
+/* grupos */
+.groups { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; }
+.group { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 14px 16px; display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.group .tag { font-size: 12px; font-weight: 700; color: var(--accent); letter-spacing: 0.06em; }
+.group p { font-size: 13.5px; color: var(--muted); }
+.group .n { font-size: 13px; font-variant-numeric: tabular-nums; }
+
+/* matriz */
+.scroll { overflow-x: auto; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th, td { padding: 10px 12px; text-align: left; border-bottom: 1px solid var(--line); vertical-align: middle; }
+th { font-size: 12px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); font-weight: 600; background: var(--bg); white-space: nowrap; }
+tr:last-child td { border-bottom: 0; }
+td.task b { font-weight: 600; }
+td.task small { display: block; color: var(--muted); font-size: 12.5px; }
+.cell { display: inline-flex; align-items: center; gap: 6px; padding: 3px 9px; border-radius: 4px; font-weight: 600; font-size: 13px; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.cell.ok { background: var(--ok-bg); color: var(--ok); }
+.cell.warn { background: var(--warn-bg); color: var(--warn); }
+.cell.bad { background: var(--bad-bg); color: var(--bad); }
+.legend { display: flex; flex-wrap: wrap; gap: 8px 16px; font-size: 13px; color: var(--muted); }
+
+/* achados */
+.filters { display: flex; flex-wrap: wrap; gap: 8px; }
+.filters button { font: inherit; font-size: 13px; font-weight: 500; color: var(--fg); background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px; cursor: pointer; }
+.filters button[aria-pressed="true"] { background: var(--brand); border-color: var(--brand); color: var(--bg); }
+button:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.findings { display: flex; flex-direction: column; gap: 10px; }
+details.finding { background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--sev1); border-radius: 6px; }
+details.finding[data-sev="3"] { border-left-color: var(--sev3); }
+details.finding[data-sev="2"] { border-left-color: var(--sev2); }
+details.finding[data-sev="1"] { border-left-color: var(--sev1); }
+details.finding summary { list-style: none; cursor: pointer; padding: 12px 16px; display: flex; gap: 12px; align-items: baseline; flex-wrap: wrap; }
+details.finding summary::-webkit-details-marker { display: none; }
+details.finding summary::after { content: "+"; margin-left: auto; color: var(--muted); font-weight: 600; }
+details.finding[open] summary::after { content: "−"; }
+.id { font-weight: 700; font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; min-width: 28px; }
+.title { font-weight: 600; flex: 1 1 280px; min-width: 0; }
+.pill { font-size: 11.5px; font-weight: 600; padding: 2px 8px; border-radius: 999px; background: var(--chip); color: var(--muted); white-space: nowrap; }
+.pill.sev3 { color: var(--sev3); } .pill.sev2 { color: var(--sev2); }
+.pill.code { color: var(--accent); }
+.body { padding: 0 16px 16px 56px; display: flex; flex-direction: column; gap: 10px; font-size: 14px; }
+.quote { border-left: 2px solid var(--line); padding-left: 12px; color: var(--muted); font-style: italic; }
+.fix { background: var(--chip); border-radius: 4px; padding: 8px 12px; }
+.fix b { color: var(--brand); font-weight: 600; }
+code { font-family: ui-monospace, "SF Mono", Consolas, monospace; font-size: 12.5px; background: var(--chip); padding: 1px 5px; border-radius: 3px; }
+
+/* ok + heurísticas */
+.two { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; }
+.two > div { min-width: 0; display: flex; flex-direction: column; gap: 12px; }
+ul.plain { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px; font-size: 14px; }
+ul.plain li { padding-left: 18px; position: relative; }
+ul.plain li::before { content: ""; position: absolute; left: 2px; top: 9px; width: 7px; height: 7px; border-radius: 50%; background: var(--ok); }
+.bars { display: flex; flex-direction: column; gap: 9px; }
+.bar { display: grid; grid-template-columns: minmax(120px, 190px) 1fr 32px; gap: 10px; align-items: center; font-size: 13.5px; }
+.track { height: 8px; background: var(--chip); border-radius: 4px; overflow: hidden; }
+.fill { height: 100%; border-radius: 4px; background: var(--accent); }
+.fill.low { background: var(--sev3); }
+.bar output { font-variant-numeric: tabular-nums; font-weight: 600; text-align: right; }
+.total { font-size: 14px; color: var(--muted); }
+.total b { font-size: 22px; color: var(--brand); }
+
+/* ordem */
+ol.order { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; counter-reset: s; }
+ol.order li { counter-increment: s; display: grid; grid-template-columns: 32px 1fr; gap: 12px; align-items: start; background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 12px 14px; font-size: 14px; }
+ol.order li::before { content: counter(s); width: 28px; height: 28px; border-radius: 50%; background: var(--brand); color: var(--bg); font-weight: 700; font-size: 13px; display: grid; place-items: center; }
+ol.order small { display: block; color: var(--muted); font-size: 13px; }
+@media (max-width: 520px) { .body { padding-left: 16px; } .bar { grid-template-columns: 1fr 32px; } .bar .track { grid-column: 1 / -1; order: 3; } h1 { font-size: 25px; } }
+</style>
+
+<main class="wrap">
+  <header>
+    <span class="label">Relatório de usabilidade · 16 dez 2026</span>
+    <h1 style="margin-top:8px">eChat: teste com grupos focais fictícios</h1>
+    <div class="meta">
+      <span>Protótipo com dados mockados</span>
+      <span>4 grupos · 20 participantes simulados · 8 tarefas</span>
+      <span>Severidade pela escala de Nielsen (0–4)</span>
+    </div>
+  </header>
+
+  <div class="notice"><strong>Simulação.</strong> Grupos, participantes, falas e taxas de sucesso são inventados e servem para levantar hipóteses. Os achados com o selo <code>código</code> foram confirmados lendo o código do protótipo. Os demais são hipóteses de comportamento a validar com usuários reais.</div>
+
+  <div class="summary" aria-label="Resumo">
+    <div class="stat"><b>6,1</b><span>nota heurística geral, de 10</span></div>
+    <div class="stat"><b>5</b><span>achados graves (sev. 3)</span></div>
+    <div class="stat"><b>8</b><span>achados moderados (sev. 2)</span></div>
+    <div class="stat"><b>0 de 20</b><span>acharam o painel lado a lado</span></div>
+  </div>
+
+  <section>
+    <h2>Grupos</h2>
+    <div class="groups">
+      <div class="group"><span class="tag">G1</span><h3>Atendentes</h3><p>Suporte N1/N2, chat o dia todo, mais de 40 conversas por dia. Foco em velocidade e volume.</p><span class="n">6 participantes</span></div>
+      <div class="group"><span class="tag">G2</span><h3>Supervisores</h3><p>Líderes de equipe que acompanham canais e protocolos. Foco em organização, busca e arquivos.</p><span class="n">5 participantes</span></div>
+      <div class="group"><span class="tag">G3</span><h3>Iniciantes</h3><p>Financeiro e administrativo, pouco contato com chat corporativo. Foco em descoberta e vocabulário.</p><span class="n">5 participantes</span></div>
+      <div class="group"><span class="tag">G4</span><h3>Acessibilidade</h3><p>Teclado e leitor de tela (2), baixa visão (1) e tela touch (1). Foco em operar sem mouse nem hover.</p><span class="n">4 participantes</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Resultado por tarefa</h2>
+    <p class="sub">Participantes que concluíram a tarefa em cada grupo. Verde: sem ajuda. Amarelo: com hesitação ou ajuda. Vermelho: a maioria não concluiu.</p>
+    <div class="scroll">
+      <table>
+        <thead><tr><th>Tarefa</th><th>G1 (6)</th><th>G2 (5)</th><th>G3 (5)</th><th>G4 (4)</th><th>Observação</th></tr></thead>
+        <tbody>
+          <tr><td class="task"><b>T1</b> Iniciar conversa direta</td><td><span class="cell ok">6/6</span></td><td><span class="cell ok">5/5</span></td><td><span class="cell ok">5/5</span></td><td><span class="cell ok">4/4</span></td><td>Fluxo mais claro do protótipo.</td></tr>
+          <tr><td class="task"><b>T2</b> Criar grupo e canal</td><td><span class="cell warn">4/6</span></td><td><span class="cell warn">3/5</span></td><td><span class="cell bad">1/5</span></td><td><span class="cell warn">3/4</span></td><td>Grupo × Canal e botão "Selecionar".</td></tr>
+          <tr><td class="task"><b>T3</b> Responder e abrir thread</td><td><span class="cell ok">6/6</span></td><td><span class="cell ok">5/5</span></td><td><span class="cell warn">3/5</span></td><td><span class="cell bad">1/4</span></td><td>Ações só aparecem em hover ou foco.</td></tr>
+          <tr><td class="task"><b>T4</b> Achar mensagem e arquivo</td><td><span class="cell warn">3/6</span></td><td><span class="cell warn">2/5</span></td><td><span class="cell warn">2/5</span></td><td><span class="cell ok">3/4</span></td><td>Dois campos de busca com escopos diferentes.</td></tr>
+          <tr><td class="task"><b>T5</b> Fixar mensagem e conversa</td><td><span class="cell warn">4/6</span></td><td><span class="cell ok">4/5</span></td><td><span class="cell warn">2/5</span></td><td><span class="cell ok">3/4</span></td><td>"Fixar no Início" × "Fixar mensagem".</td></tr>
+          <tr><td class="task"><b>T6</b> Silenciar, arquivar, não lida</td><td><span class="cell ok">6/6</span></td><td><span class="cell warn">3/5</span></td><td><span class="cell warn">2/5</span></td><td><span class="cell warn">2/4</span></td><td>Arquivar sem aviso nem desfazer.</td></tr>
+          <tr><td class="task"><b>T7</b> Lista e conversa lado a lado</td><td><span class="cell bad">1/6</span></td><td><span class="cell bad">1/5</span></td><td><span class="cell bad">0/5</span></td><td><span class="cell bad">0/4</span></td><td>Só existe arrastando a borda de 6 px.</td></tr>
+          <tr><td class="task"><b>T8</b> Mencionar e marcar protocolo</td><td><span class="cell ok">6/6</span></td><td><span class="cell ok">4/5</span></td><td><span class="cell warn">3/5</span></td><td><span class="cell ok">3/4</span></td><td>Botões @ e # ajudam; "#" soa vago.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2>Achados</h2>
+    <div class="filters" role="group" aria-label="Filtrar por severidade">
+      <button type="button" data-f="all" aria-pressed="true">Todos (16)</button>
+      <button type="button" data-f="3" aria-pressed="false">Graves (5)</button>
+      <button type="button" data-f="2" aria-pressed="false">Moderados (8)</button>
+      <button type="button" data-f="1" aria-pressed="false">Cosméticos (3)</button>
+    </div>
+    <div class="findings" id="findings">
+
+      <details class="finding" data-sev="3" open>
+        <summary><span class="id">A1</span><span class="title">O painel lado a lado não é descobrível (T7)</span><span class="pill sev3">Grave</span><span class="pill code">código</span></summary>
+        <div class="body">
+          <p>O modo lista + conversa só liga ao arrastar a borda esquerda, uma alça de 6 px sem ícone (<code>ChatPanel.tsx:51-70</code>, <code>useChatPanel.ts:282</code>). Não há botão de expandir e a alça não tem <code>tabIndex</code>, diferente da alça do composer.</p>
+          <p class="quote">G1: "Eu fico voltando pra lista toda hora. Achei que não tinha jeito."</p>
+          <p class="fix"><b>Correção:</b> botão "Expandir" no cabeçalho, ao lado de Minimizar, e alça focável com as setas do teclado.</p>
+        </div>
+      </details>
+
+      <details class="finding" data-sev="3">
+        <summary><span class="id">A2</span><span class="title">Ações da mensagem só aparecem em hover ou foco (T3)</span><span class="pill sev3">Grave</span><span class="pill code">código</span></summary>
+        <div class="body">
+          <p><code>ChatBubble.tsx:68</code> mostra a barra apenas em <code>:hover</code> e <code>:focus-within</code>. Em tela touch ela nunca aparece. No teclado só aparece depois de focar o balão, e nada avisa isso.</p>
+          <p class="quote">G4 (touch): "Toquei na mensagem e nada aconteceu."</p>
+          <p class="fix"><b>Correção:</b> alternativa visível no touch (toque longo ou botão "⋮") e dica de teclado.</p>
+        </div>
+      </details>
+
+      <details class="finding" data-sev="3">
+        <summary><span class="id">A3</span><span class="title">Arquivar não dá feedback nem desfazer (T6)</span><span class="pill sev3">Grave</span><span class="pill code">código</span></summary>
+        <div class="body">
+          <p><code>handleToggleContactArchive</code> só alterna o id e a conversa some da lista na hora (<code>useChatPanel.ts:261-264</code>). "Arquivadas" fica em outra área do app.</p>
+          <p class="quote">G3: "Sumiu. Apaguei sem querer?"</p>
+          <p class="fix"><b>Correção:</b> aviso "Conversa arquivada" com botão "Desfazer".</p>
+        </div>
+      </details>
+
+      <details class="finding" data-sev="3">
+        <summary><span class="id">A4</span><span class="title">"Selecionar" como botão de criar grupo ou canal (T2)</span><span class="pill sev3">Grave</span><span class="pill code">código</span></summary>
+        <div class="body">
+          <p>Em Grupo e Canal o botão final é "Selecionar" (<code>chat.newChat.confirm</code>), mas a ação cria algo. A diferença entre Grupo e Canal não é explicada, e "Onde" e "Público: aparece em Explorar canais de {context}" são vagos.</p>
+          <p class="quote">G3: "Selecionar o quê? Já selecionei as pessoas."</p>
+          <p class="fix"><b>Correção:</b> "Criar grupo" e "Criar canal", uma linha de explicação em cada aba, e "Onde" → "Contexto".</p>
+        </div>
+      </details>
+
+      <details class="finding" data-sev="3">
+        <summary><span class="id">A5</span><span class="title">Não dá para editar nem excluir mensagem enviada</span><span class="pill sev3">Grave</span></summary>
+        <div class="body">
+          <p>O menu de ações não tem editar nem excluir, e Enter envia direto (<code>ChatComposer.tsx:122</code>). Os grupos perguntaram o que fazer após enviar com erro.</p>
+          <p class="quote">G1: "Mandei pro cliente errado e agora?"</p>
+          <p class="fix"><b>Correção:</b> editar e excluir nas próprias mensagens, ou ao menos desfazer por alguns segundos.</p>
+        </div>
+      </details>
+
+      <details class="finding" data-sev="2">
+        <summary><span class="id">A6</span><span class="title">A busca da lista só olha nome e prévia</span><span class="pill sev2">Moderado</span><span class="pill code">código</span></summary>
+        <div class="body">
+          <p><code>useChatPanel.ts:265</code> filtra por nome e prévia, então não acha texto de mensagens antigas (T4). O rótulo é fiel, mas o usuário espera busca completa.</p>
+          <p class="fix"><b>Correção:</b> oferecer "Buscar nas mensagens" quando a lista vier vazia.</p>
+        </div>
+      </details>
+
+      <details class="finding" data-sev="2">
+        <summary><span class="id">A7</span><span class="title">Busca sem normalização de acentos</span><span class="pill sev2">Moderado</span><span class="pill code">código</span></summary>
+        <div class="body">
+          <p>"conexao" não encontra "conexão" (<code>useChatPanel.ts:265,503</code>).</p>
+          <p class="fix"><b>Correção:</b> normalizar com <code>normalize("NFD")</code> antes de comparar.</p>
+        </div>
+      </details>
+
+      <details class="finding" data-sev="2">
+        <summary><span class="id">A8</span><span class="title">Diálogo de descarte inverte o sentido de "Cancelar"</span><span class="pill sev2">Moderado</span><span class="pill code">código</span></summary>
+        <div class="body">
+          <p>"Cancelar" mantém o que foi preenchido e "Sim, desejo excluir!" descarta (<code>chat.newChat.discard</code>).</p>
+          <p class="fix"><b>Correção:</b> título "Descartar conversa?" com os botões "Continuar editando" e "Descartar".</p>
+        </div>
+      </details>
+
+      <details class="finding" data-sev="2">
+        <summary><span class="id">A9</span><span class="title">"Fixar" tem três nomes diferentes</span><span class="pill sev2">Moderado</span><span class="pill code">código</span></summary>
+        <div class="body">
+          <p>"Fixar no Início", "Fixar mensagem", seção "Fixado" e "Mensagens fixadas" (<code>pt-BR.json:154,206,246</code>). "Início" é a home do app, não o topo da lista.</p>
+          <p class="fix"><b>Correção:</b> usar "Fixar no topo" para conversas.</p>
+        </div>
+      </details>
+
+      <details class="finding" data-sev="2">
+        <summary><span class="id">A10</span><span class="title">"Abrir no lugar" como título do menu lateral</span><span class="pill sev2">Moderado</span><span class="pill code">código</span></summary>
+        <div class="body">
+          <p>Jargão que ninguém soube explicar (<code>chat.menu.title</code>).</p>
+          <p class="fix"><b>Correção:</b> "Ver" ou "Painel lateral".</p>
+        </div>
+      </details>
+
+      <details class="finding" data-sev="2">
+        <summary><span class="id">A11</span><span class="title">Cinco controles desabilitados com "Em breve"</span><span class="pill sev2">Moderado</span><span class="pill code">código</span></summary>
+        <div class="body">
+          <p>Formatação, ditar, gravar, encaminhar e mais reações (<code>ChatComposer.tsx:22,26,27</code>, <code>ChatMessageActions.tsx:20,55</code>). A dica só aparece no hover.</p>
+          <p class="fix"><b>Correção:</b> esconder o que não funciona, ou reunir tudo num menu "Em breve".</p>
+        </div>
+      </details>
+
+      <details class="finding" data-sev="2">
+        <summary><span class="id">A12</span><span class="title">Enter envia e Shift+Enter quebra linha, sem nenhuma dica</span><span class="pill sev2">Moderado</span><span class="pill code">código</span></summary>
+        <div class="body">
+          <p><code>ChatComposer.tsx:122</code>. Iniciantes quebraram a linha com Enter e enviaram mensagens incompletas.</p>
+          <p class="fix"><b>Correção:</b> dica discreta no tooltip do botão Enviar.</p>
+        </div>
+      </details>
+
+      <details class="finding" data-sev="2">
+        <summary><span class="id">A13</span><span class="title">No modo estreito, perfil, arquivos e thread substituem a conversa</span><span class="pill sev2">Moderado</span><span class="pill code">código</span></summary>
+        <div class="body">
+          <p><code>useChatPanel.ts:299</code>. O usuário perde o contexto de onde estava.</p>
+          <p class="fix"><b>Correção:</b> manter o Voltar bem visível e mostrar o nome da conversa no título do painel.</p>
+        </div>
+      </details>
+
+      <details class="finding" data-sev="1">
+        <summary><span class="id">A14</span><span class="title">"Nova conversa" também cria grupo e canal</span><span class="pill">Cosmético</span></summary>
+        <div class="body"><p class="fix"><b>Ideia:</b> "Nova conversa ou grupo" no botão e no título do modal.</p></div>
+      </details>
+      <details class="finding" data-sev="1">
+        <summary><span class="id">A15</span><span class="title">Anexo vira mensagem "📎 nome" sem progresso nem prévia</span><span class="pill">Cosmético</span></summary>
+        <div class="body"><p>Limite do protótipo, mas passa a impressão de envio concluído.</p></div>
+      </details>
+      <details class="finding" data-sev="1">
+        <summary><span class="id">A16</span><span class="title">"Protocolo" não é claro para quem não atende clientes</span><span class="pill">Cosmético</span></summary>
+        <div class="body"><p class="fix"><b>Ideia:</b> exemplo no tooltip do botão "#".</p></div>
+      </details>
+    </div>
+  </section>
+
+  <section class="two">
+    <div>
+      <h2>O que funcionou bem</h2>
+      <ul class="plain">
+        <li>Iniciar conversa direta foi unânime e rápido nos quatro grupos.</li>
+        <li>Os botões "@" e "#" ajudaram quem não conhecia o gatilho por digitação (G3).</li>
+        <li>Rascunho por conversa e a prévia "Rascunho:" na lista. G1 elogiou muito.</li>
+        <li>Filtros "Todas / Não lidas / Menções" entendidos sem explicação.</li>
+        <li>Os <code>aria-label</code> nas ações deixaram o leitor de tela navegar bem pelo composer.</li>
+      </ul>
+    </div>
+    <div>
+      <h2>Notas por heurística</h2>
+      <div class="bars" id="bars"></div>
+      <p class="total">Geral <b>6,1</b> / 10</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Ordem sugerida de correção</h2>
+    <ol class="order">
+      <li><div><b>Textos</b> (A4, A8, A9, A10)<small>Só <code>messages/pt-BR.json</code>. Baixo risco e ganho imediato.</small></div></li>
+      <li><div><b>Aviso com desfazer ao arquivar e silenciar</b> (A3)</div></li>
+      <li><div><b>Botão de expandir painel e alça acessível</b> (A1)</div></li>
+      <li><div><b>Ações da mensagem no touch</b> (A2)</div></li>
+      <li><div><b>Busca sem acento e escopo da busca</b> (A7, A6)</div></li>
+      <li><div><b>Limpar controles desabilitados e dicas de teclado</b> (A11, A12)</div></li>
+      <li><div><b>Editar e excluir mensagem</b> (A5)<small>Maior esforço. Definir com produto.</small></div></li>
+    </ol>
+    <p class="sub">Próximo passo: validar A1, A2, A3 e A4 com 5 usuários reais, um por grupo e um extra de G3. Uma sessão de 20 minutos basta para confirmar.</p>
+  </section>
+</main>
+
+<script>
+(function () {
+  var data = [
+    ["H1 Status do sistema", 6], ["H2 Linguagem do usuário", 6], ["H3 Controle e liberdade", 5],
+    ["H4 Consistência", 7], ["H5 Prevenção de erros", 6], ["H6 Reconhecimento", 7],
+    ["H7 Eficiência", 6], ["H8 Minimalismo", 6], ["H9 Recuperação de erros", 7], ["H10 Ajuda", 5]
+  ];
+  var bars = document.getElementById("bars");
+  data.forEach(function (d) {
+    var row = document.createElement("div");
+    row.className = "bar";
+    var name = document.createElement("span"); name.textContent = d[0];
+    var track = document.createElement("div"); track.className = "track";
+    var fill = document.createElement("div"); fill.className = "fill" + (d[1] <= 5 ? " low" : ""); fill.style.width = d[1] * 10 + "%";
+    track.appendChild(fill);
+    var out = document.createElement("output"); out.textContent = d[1];
+    row.appendChild(name); row.appendChild(track); row.appendChild(out);
+    bars.appendChild(row);
+  });
+
+  var buttons = document.querySelectorAll(".filters button");
+  var items = document.querySelectorAll("#findings .finding");
+  buttons.forEach(function (b) {
+    b.addEventListener("click", function () {
+      var f = b.getAttribute("data-f");
+      buttons.forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
+      items.forEach(function (it) { it.hidden = f !== "all" && it.getAttribute("data-sev") !== f; });
+    });
+  });
+})();
+</script>

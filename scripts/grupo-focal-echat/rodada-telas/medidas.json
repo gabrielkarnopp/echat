@@ -1,0 +1,693 @@
+{
+  "lista": {
+    "itens": 6,
+    "fontes": {
+      "9": {
+        "n": 1,
+        "ex": [
+          "LOGO"
+        ]
+      },
+      "10": {
+        "n": 1,
+        "ex": [
+          "3"
+        ]
+      },
+      "11": {
+        "n": 1,
+        "ex": [
+          "3"
+        ]
+      }
+    },
+    "alvosPequenos": {},
+    "contraste": {
+      "placeholderBusca": {
+        "ratio": 5.33,
+        "fg": "rgb(107, 107, 107)",
+        "opacidade": 1,
+        "bg": "rgb(255,255,255)",
+        "tamanho": "12px"
+      },
+      "hora": {
+        "ratio": 8.86,
+        "fg": "rgb(74, 74, 74)",
+        "opacidade": 1,
+        "bg": "rgb(255,255,255)",
+        "tamanho": "12px"
+      },
+      "previa": {
+        "ratio": 8.86,
+        "fg": "rgb(74, 74, 74)",
+        "opacidade": 1,
+        "bg": "rgb(255,255,255)",
+        "tamanho": "12px"
+      },
+      "secao": null,
+      "filtroInativo": {
+        "ratio": 6.9,
+        "fg": "rgb(74, 74, 74)",
+        "opacidade": 1,
+        "bg": "rgb(226,227,229)",
+        "tamanho": "12px"
+      },
+      "iconeBusca": {
+        "ratio": 3.54,
+        "fg": "rgb(111, 139, 168)",
+        "opacidade": 1,
+        "bg": "rgb(255,255,255)",
+        "tamanho": "16px"
+      }
+    },
+    "naoLidas": 1,
+    "mencoes": 1,
+    "buscaSemResultado": {
+      "itens": 0,
+      "textoDaLista": "Todas Não lidas Menções Nenhuma conversa encontrada Nova conversa"
+    },
+    "buscaPorConteudo": 1,
+    "maisOpcoesDaLista": {
+      "abriuMenu": true
+    },
+    "secaoRecolhe": true,
+    "previaXUltima": {
+      "previa": "UI UI/UX + Télcio Télcio: Valeu! Se achar algum ajuste de espaçamento, comenta direto no arquivo. 10h30",
+      "ultimaMensagem": "Valeu! Se achar algum ajuste de espaçamento, comenta direto no arquivo. 10h26"
+    },
+    "itemSelecionado": {
+      "ariaCurrent": "true"
+    },
+    "naoLidasAoAbrir": {
+      "emblemaAntes": 2,
+      "emblemaDepois": 0
+    },
+    "seloNoTrilho": [
+      {
+        "app": "eChat",
+        "selo": null
+      },
+      {
+        "app": "Elleven",
+        "selo": null
+      },
+      {
+        "app": "Explorar",
+        "selo": null
+      }
+    ]
+  },
+  "estadoVazioSemSelecao": {
+    "texto": "Nenhuma conversa aberta Escolha uma conversa na lista ou comece uma nova.",
+    "botaoNovaConversa": true
+  },
+  "conversaDireta": {
+    "alvosPequenos": {
+      "Redimensionar chat": "841x20",
+      "Digite uma mensagem…": "825x20"
+    },
+    "fontes": {
+      "9": {
+        "n": 1,
+        "ex": [
+          "LOGO"
+        ]
+      },
+      "10": {
+        "n": 1,
+        "ex": [
+          "3"
+        ]
+      },
+      "11": {
+        "n": 1,
+        "ex": [
+          "3"
+        ]
+      }
+    },
+    "estruturaDaThread": {
+      "elementosForaDasMensagens": [
+        "Hoje"
+      ],
+      "horarioVisivel": true,
+      "totalMensagens": 7
+    },
+    "regiaoAoVivo": {
+      "log": 1,
+      "live": 0
+    },
+    "contraste": {
+      "textoBolhaCinza": {
+        "ratio": 8.17,
+        "fg": "rgb(74, 74, 74)",
+        "opacidade": 1,
+        "bg": "rgb(243,246,248)",
+        "tamanho": "14px"
+      },
+      "textoBolhaAzul": {
+        "ratio": 6.05,
+        "fg": "rgb(74, 74, 74)",
+        "opacidade": 1,
+        "bg": "rgb(191,216,243)",
+        "tamanho": "14px"
+      },
+      "placeholderCompositor": {
+        "ratio": 8.86,
+        "fg": "rgb(74, 74, 74)",
+        "opacidade": 1,
+        "bg": "rgb(255,255,255)",
+        "tamanho": "14px"
+      },
+      "iconeCompositor": {
+        "ratio": 8.54,
+        "fg": "rgb(74, 74, 74)",
+        "opacidade": 1,
+        "bg": "rgb(249,251,252)",
+        "tamanho": "13.3333px"
+      },
+      "iconeEnviarDesabilitado": {
+        "ratio": 3.47,
+        "fg": "rgb(118, 137, 157)",
+        "opacidade": 1,
+        "bg": "rgb(249,251,252)",
+        "tamanho": "13.3333px"
+      },
+      "iconeBuscarNaConversa": {
+        "ratio": 8.86,
+        "fg": "rgb(74, 74, 74)",
+        "opacidade": 1,
+        "bg": "rgb(255,255,255)",
+        "tamanho": "13.3333px"
+      }
+    },
+    "barraDeAcoes": {
+      "visivel": true,
+      "topo": 138,
+      "topoDaLista": 124,
+      "cortadaPeloTopo": false,
+      "botoes": [
+        "Reagir com 😂 28x28",
+        "Reagir com 😊 28x28",
+        "Reagir com 👍 28x28",
+        "Reagir com 🎉 28x28",
+        "Adicionar reação 28x28",
+        "Responder 28x28",
+        "Responder em thread 28x28",
+        "Favoritar 28x28",
+        "Encaminhar 28x28",
+        "Fixar mensagem 28x28"
+      ]
+    },
+    "teclado": {
+      "paradasAteOCampo": 76,
+      "paradas": [
+        "Canais e Grupos",
+        "V Grupo Voalle Liana: 🚨⏳ COMU",
+        "DJ Dev - Jornada Vender Uriel:",
+        "UI UI/UX + Télcio Télcio: Vale",
+        "Ha # Hackthon Você: Já tenho u",
+        "WV Website Voalle Você: pode a",
+        "Fernando Antonio Moura Mendes ",
+        "Buscar na conversa",
+        "Mais opções",
+        "Bom dia, Gabriel! Conseguiu ol",
+        "Reagir com 😂",
+        "Reagir com 😊",
+        "Reagir com 👍",
+        "Reagir com 🎉",
+        "Responder",
+        "Responder em thread",
+        "Favoritar",
+        "Fixar mensagem",
+        "Bom dia! Consegui sim, já está",
+        "Reagir com 😂",
+        "Reagir com 😊",
+        "Reagir com 👍",
+        "Reagir com 🎉",
+        "Responder",
+        "Responder em thread",
+        "Favoritar",
+        "Fixar mensagem",
+        "Perfeito. E o menu da coluna d",
+        "Reagir com 😂",
+        "Reagir com 😊",
+        "Reagir com 👍",
+        "Reagir com 🎉",
+        "Responder",
+        "Responder em thread",
+        "Favoritar",
+        "Fixar mensagem",
+        "Está. Dados do usuário, Tópico",
+        "Desafixar mensagem",
+        "Reagir com 😂",
+        "Reagir com 😊",
+        "Reagir com 👍",
+        "Reagir com 🎉",
+        "Responder",
+        "Responder em thread",
+        "Favoritar",
+        "Desafixar mensagem",
+        "Show! Vou revisar ainda hoje e",
+        "Desafixar mensagem",
+        "Reagir com 😂",
+        "Reagir com 😊",
+        "Reagir com 👍",
+        "Reagir com 🎉",
+        "Responder",
+        "Responder em thread",
+        "Favoritar",
+        "Desafixar mensagem",
+        "Combinado, qualquer ajuste é s",
+        "Reagir com 😂",
+        "Reagir com 😊",
+        "Reagir com 👍",
+        "Reagir com 🎉",
+        "Responder",
+        "Responder em thread",
+        "Favoritar",
+        "Fixar mensagem",
+        "tesss 😂 😊 👍 🎉",
+        "Reagir com 😂",
+        "Reagir com 😊",
+        "Reagir com 👍",
+        "Reagir com 🎉",
+        "Responder",
+        "Responder em thread",
+        "Favoritar",
+        "Fixar mensagem",
+        "Redimensionar chat",
+        "Digite uma mensagem…"
+      ],
+      "alcancouBarraDeAcoes": true,
+      "alcancouBotaoDesafixar": true
+    },
+    "focoVisivel": {
+      "itemDaLista": {
+        "classeFocusVisible": true,
+        "outline": "solid 2px",
+        "sombra": false,
+        "ripple": false
+      },
+      "filtro": {
+        "classeFocusVisible": true,
+        "outline": "solid 2px",
+        "sombra": false,
+        "ripple": false
+      },
+      "buscarNaConversa": {
+        "classeFocusVisible": true,
+        "outline": "solid 2px",
+        "sombra": false,
+        "ripple": false
+      }
+    }
+  },
+  "acoesSemEfeito": {
+    "mensagem": {
+      "👍": {
+        "desabilitado": false,
+        "dica": false,
+        "semEfeito": false
+      },
+      "Adicionar reação": {
+        "desabilitado": true,
+        "dica": true,
+        "semEfeito": null
+      },
+      "Encaminhar": {
+        "desabilitado": true,
+        "dica": true,
+        "semEfeito": null
+      },
+      "Favoritar": {
+        "desabilitado": false,
+        "dica": false,
+        "semEfeito": false,
+        "ariaPressed": "false → true"
+      }
+    },
+    "compositor": {
+      "Anexar arquivo": {
+        "desabilitado": false,
+        "dica": false,
+        "semEfeito": false,
+        "abreSeletorDeArquivos": true
+      },
+      "Formatação": {
+        "desabilitado": true,
+        "dica": true,
+        "semEfeito": null
+      },
+      "Emoji": {
+        "desabilitado": false,
+        "dica": false,
+        "semEfeito": false
+      },
+      "Ditar": {
+        "desabilitado": true,
+        "dica": true,
+        "semEfeito": null
+      },
+      "Gravar áudio": {
+        "desabilitado": true,
+        "dica": true,
+        "semEfeito": null
+      }
+    }
+  },
+  "envioERolagem": {
+    "abreNoFim": {
+      "scrollTop": 149,
+      "max": 149,
+      "rolavel": true,
+      "noFim": true,
+      "ultimaVisivel": true
+    },
+    "depoisDeEnviar": {
+      "scrollTop": 211,
+      "max": 211,
+      "rolavel": true,
+      "noFim": true,
+      "ultimaVisivel": true
+    },
+    "shiftEnterQuebraLinha": true,
+    "listaDepoisDeEnviar": {
+      "previa": "WV Website Voalle Você: linha 1 linha 2 11h41",
+      "ordem": [
+        "Fernando Antonio M",
+        "Website Voalle",
+        "Grupo Voalle",
+        "Dev - Jornada Vend",
+        "UI/UX + Télcio",
+        "# Hackthon"
+      ]
+    },
+    "rascunhoApósTrocar": "rascunho importante",
+    "depoisDe12Envios": {
+      "scrollTop": 758,
+      "max": 758,
+      "rolavel": true,
+      "noFim": true,
+      "ultimaVisivel": true
+    },
+    "respostaEmGrupo": {
+      "citaAutor": "Respondendo a Liana",
+      "autorDaMensagem": "Liana"
+    },
+    "escCancelaResposta": true
+  },
+  "mencaoEProtocolo": {
+    "arroba": {
+      "abre": true,
+      "itens": 6,
+      "primeiros": [
+        "AM\nAngelica Moreira Pereira",
+        "BR\nBruna Rossato",
+        "DS\nDiego Spiegelberg Zuge",
+        "FA\nFernando Antonio Moura Mendes Neves"
+      ],
+      "textoDepoisDeEscolher": "@Bruna Rossato "
+    },
+    "hashtag": {
+      "abre": true,
+      "itens": 6,
+      "primeiros": [
+        "2025120701 - Falha de conexão - Cliente Lemos",
+        "2025120702 - Troca de plano - Fibra 500 Mega",
+        "2025120703 - Segunda via de fatura",
+        "2025120704 - Instalação agendada - Bairro Centro"
+      ]
+    },
+    "escFechaLista": true
+  },
+  "paineis": {
+    "menuDaConversa": [
+      "Dados do usuário",
+      "Tópicos",
+      "Arquivos",
+      "Mensagens fixadas"
+    ],
+    "perfil": {
+      "larguraPainel": 405,
+      "larguraDoCampoDaConversa": 420,
+      "foco": "Informações do perfil",
+      "asideSemantico": true,
+      "texto": "Informações do perfil NF Fernando Antonio Moura Mendes N... Funções user Nome de usuário fernando.neves Biografia https://vcall.grupovoalle.com.br/designLab Hora local 15:11 (UTC - 3) Último login 13:30 E-mail fernando.neves@grupovoalle.com.br Criado em 26 de "
+    },
+    "topicos": {
+      "aberto": true,
+      "larguraPainel": 405,
+      "larguraDoCampoDaConversa": 420,
+      "foco": "Tópicos",
+      "campos": [
+        "Pesquisar tópicos",
+        ""
+      ],
+      "alvosPequenos": {
+        "INPUT": "116x19"
+      },
+      "texto": "Tópicos Todos ​ NF Fernando Antonio Moura Mendes N... Revisão do layout da listagem 4 respostas 10h30 GK Gabriel Karnopp Menu da coluna da direita 2 respostas 10h30"
+    },
+    "escFechaPainel": true,
+    "trocaDePainel": {
+      "itensDoMenu": [
+        "Dados do usuário",
+        "Tópicos",
+        "Arquivos",
+        "Mensagens fixadas"
+      ],
+      "tituloDepois": "Nenhum resultado encontrado"
+    },
+    "arquivos": {
+      "aberto": true,
+      "titulo": "Nenhum resultado encontrado",
+      "larguraPainel": 405,
+      "larguraDoCampoDaConversa": 420,
+      "foco": "Arquivos",
+      "campos": [
+        "Pesquisar arquivos",
+        ""
+      ],
+      "alvosPequenos": {
+        "INPUT": "116x19"
+      },
+      "texto": "Arquivos Todos ​ Nenhum resultado encontrado",
+      "botoes": []
+    },
+    "fixadas": {
+      "aberto": true,
+      "larguraPainel": 405,
+      "larguraDoCampoDaConversa": 420,
+      "foco": "Mensagens fixadas",
+      "campos": [
+        "Pesquisar mensagens fixadas"
+      ],
+      "alvosPequenos": {},
+      "texto": "Mensagens fixadas NF Fernando Antonio Moura Mendes N... Show! Vou revisar ainda hoje e te passo o feedback. 10h26 GK Gabriel Karnopp Está. Dados do usuário, Tópicos e Arquivos já trocam a coluna. 10h22"
+    },
+    "fixadasClique": {
+      "destacouMensagem": true
+    },
+    "fecharPainel": {
+      "fechou": true,
+      "foco": "Mais opções"
+    },
+    "pesquisa": {
+      "aberto": true,
+      "titulo": "Nenhum resultado encontrado",
+      "larguraPainel": 405,
+      "larguraDoCampoDaConversa": 420,
+      "foco": "Pesquisar mensagens",
+      "campos": [
+        "Pesquisar mensagens"
+      ],
+      "alvosPequenos": {},
+      "resultadoParaLayout": "Fernando Antonio Moura Mendes N... Hoje, 10h02 Bom dia, Gabriel! Conseguiu olhar o layout da listagem de chats?",
+      "mostraAutorOuHorario": true,
+      "destacaOTermo": 1,
+      "cliqueNoResultadoLevaAMensagem": true,
+      "semResultado": "Pesquisar mensagens Nenhum resultado encontrado"
+    }
+  },
+  "thread": {
+    "painel": {
+      "titulo": "Thread",
+      "foco": "Thread",
+      "temCheckbox": true,
+      "textoDoCheckbox": true
+    },
+    "depoisDeResponder": {
+      "respostasNoPainel": true,
+      "contadorNaConversa": true
+    },
+    "alvosPequenos": {
+      "Redimensionar chat": "370x20",
+      "Digite uma mensagem…": "354x20"
+    }
+  },
+  "detalhesDoGrupo": {
+    "canais": {
+      "Grupo Voalle": {
+        "cabecalho": "11 membros",
+        "avatarOnline": false
+      },
+      "Dev - Jornada": {
+        "cabecalho": "5 membros",
+        "avatarOnline": false
+      },
+      "UI/UX": {
+        "cabecalho": "3 membros",
+        "avatarOnline": false
+      },
+      "Hackthon": {
+        "cabecalho": "9 membros",
+        "avatarOnline": false
+      },
+      "Website": {
+        "cabecalho": "7 membros",
+        "avatarOnline": false
+      }
+    },
+    "painel": "Detalhes do grupo W Website Voalle Contexto Grupo Voalle Pessoas - 7 AM Angelica Moreira Pereira Dono BR Bruna Rossato Membro DS Diego Spiegelberg Zuge Membro FA Fernando Antonio Moura Mendes Neves Membro GK Gabriel Karnopp (você) Membro JD João D Avila Blos Membro JP João Paulo Andrades Antunes Membro",
+    "mostraPessoasComPapel": true
+  },
+  "perfilDeContatoNovo": {
+    "estadoVazio": true,
+    "perfil": "",
+    "camposComTraco": 0
+  },
+  "larguraComPainel": {
+    "1920x1080": {
+      "campoSemPainel": 1379,
+      "campoVisivel": 974,
+      "colunaVisivel": 1008,
+      "campo": 974,
+      "painel": 405,
+      "larguraDaColunaDaConversa": 1008,
+      "painelSobreAConversa": false,
+      "rolagemHorizontalNaPagina": false,
+      "cabecalhoVisivel": true
+    },
+    "1366x768": {
+      "campoSemPainel": 825,
+      "campoVisivel": 420,
+      "colunaVisivel": 454,
+      "campo": 420,
+      "painel": 405,
+      "larguraDaColunaDaConversa": 454,
+      "painelSobreAConversa": false,
+      "rolagemHorizontalNaPagina": false,
+      "cabecalhoVisivel": true
+    },
+    "1280x720": {
+      "campoSemPainel": 739,
+      "campoVisivel": 351,
+      "colunaVisivel": 368,
+      "campo": 739,
+      "painel": 405,
+      "larguraDaColunaDaConversa": 773,
+      "painelSobreAConversa": true,
+      "rolagemHorizontalNaPagina": false,
+      "cabecalhoVisivel": true
+    },
+    "1024x768": {
+      "campoSemPainel": 483,
+      "campoVisivel": 95,
+      "colunaVisivel": 112,
+      "campo": 483,
+      "painel": 405,
+      "larguraDaColunaDaConversa": 517,
+      "painelSobreAConversa": true,
+      "rolagemHorizontalNaPagina": false,
+      "cabecalhoVisivel": true
+    }
+  },
+  "painelFlutuante": {
+    "botaoAbrir": {
+      "w": 32,
+      "h": 32
+    },
+    "aberto": 1,
+    "painelPadrao": {
+      "w": 413,
+      "h": 752,
+      "foco": "Abrir eChat",
+      "ariaModal": null
+    },
+    "fontes": {
+      "10": {
+        "n": 1,
+        "ex": [
+          "3"
+        ]
+      }
+    },
+    "estreito": {
+      "controles": [
+        "Minimizar",
+        "Abrir em nova janela",
+        "Fechar",
+        "Voltar",
+        "Buscar na conversa",
+        "Mais opções",
+        "Desafixar mensagem",
+        "Desafixar mensagem",
+        "Digite uma mensagem…",
+        "",
+        "Anexar arquivo",
+        "Formatação",
+        "Emoji",
+        "Mencionar",
+        "Marcar protocolo",
+        "Ditar",
+        "Gravar áudio",
+        "Enviar"
+      ],
+      "temBuscaNaConversa": true,
+      "temMenuDePaineis": true,
+      "fixarMensagemPorHover": true,
+      "voltarTamanho": "337x41 fonte 12px",
+      "alvosPequenos": {
+        "Redimensionar chat": "395x20",
+        "Digite uma mensagem…": "379x20"
+      },
+      "threadSemEfeito": false
+    },
+    "escFecha": false,
+    "minimizado": {
+      "h": 48,
+      "w": 325,
+      "texto": "NF Fernando Antonio Moura Mendes N..."
+    },
+    "largo": {
+      "w": 836,
+      "listaMaisConversa": true
+    },
+    "largoComPainel": {
+      "w": 1241,
+      "campo": 389
+    },
+    "largoComPainel1024": {
+      "w": 836,
+      "campo": 389
+    }
+  },
+  "threadFantasmaNoPainelFlutuante": {
+    "colunaAbertaNoEstreito": true,
+    "larguraAntes": 413,
+    "depoisDeAlargar": {
+      "colunaThread": true,
+      "titulo": "",
+      "largura": 1241
+    }
+  },
+  "estrutura": {
+    "lang": "pt-BR",
+    "main": 1,
+    "nav": 1,
+    "listaComRole": 2,
+    "titulosH": 0,
+    "avatarComAlt": 0
+  }
+}

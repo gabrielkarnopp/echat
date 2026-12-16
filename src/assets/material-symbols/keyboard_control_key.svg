@@ -1,0 +1,10 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="keyboard_control_key">
+<mask id="mask0_0_163" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="20" height="20">
+<rect id="Bounding box" width="20" height="20" fill="#D9D9D9"/>
+</mask>
+<g mask="url(#mask0_0_163)">
+<path id="keyboard_control_key_2" d="M5.33333 11.1667L4.16667 10L10 4.16667L15.8333 10L14.6667 11.1667L10 6.52083L5.33333 11.1667Z" fill="#4A4A4A"/>
+</g>
+</g>
+</svg>

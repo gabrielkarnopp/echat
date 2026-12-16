@@ -1,0 +1,323 @@
+{
+  "A1 abre a conversa no fim": {
+    "ok": true,
+    "detalhe": {
+      "scrollTop": 14,
+      "max": 14,
+      "noFim": true,
+      "ultimaVisivel": true
+    }
+  },
+  "A1 depois de 12 envios a última mensagem está visível": {
+    "ok": true,
+    "detalhe": {
+      "scrollTop": 758,
+      "max": 758,
+      "noFim": true,
+      "ultimaVisivel": true
+    }
+  },
+  "A1 conversa longa (Website) abre no fim": {
+    "ok": true,
+    "detalhe": {
+      "scrollTop": 149,
+      "max": 149,
+      "noFim": true,
+      "ultimaVisivel": true
+    }
+  },
+  "A1 sem mensagem nova, o botão 'Ir para a última mensagem' não aparece": {
+    "ok": true
+  },
+  "A5 toda mensagem mostra horário (HHhMM) e há separador 'Hoje'": {
+    "ok": true,
+    "detalhe": {
+      "times": 19,
+      "msgs": 19,
+      "sep": true,
+      "fmt": true
+    }
+  },
+  "M lista: prévia e horário atualizam depois de enviar": {
+    "ok": true,
+    "detalhe": "NF Fernando Antonio Moura Mendes N... Você: Fechado, combinado 11h47"
+  },
+  "M rascunho aparece na prévia da lista": {
+    "ok": true,
+    "detalhe": "V Grupo Voalle Rascunho: estou digitando isto 10h30"
+  },
+  "M rascunho volta ao reabrir a conversa": {
+    "ok": true
+  },
+  "M conversa com mensagem nova sobe para o topo da seção Canais": {
+    "ok": true,
+    "detalhe": [
+      "Fernando Antonio Moura Mendes N...",
+      "Dev - Jornada Vender",
+      "Grupo Voalle",
+      "UI/UX + Télcio",
+      "# Hackthon",
+      "Website Voalle"
+    ]
+  },
+  "A2 foco por teclado visível: item da lista": {
+    "ok": true,
+    "detalhe": {
+      "outline": "solid 2px rgb(48, 111, 239)"
+    }
+  },
+  "A2 foco por teclado visível: filtro": {
+    "ok": true,
+    "detalhe": {
+      "outline": "solid 2px rgb(48, 111, 239)"
+    }
+  },
+  "A2 foco por teclado visível: Buscar na conversa": {
+    "ok": true,
+    "detalhe": {
+      "outline": "solid 2px rgb(48, 111, 239)"
+    }
+  },
+  "A2 foco por teclado visível: Enviar/ferramenta Emoji": {
+    "ok": true,
+    "detalhe": {
+      "outline": "solid 2px rgb(48, 111, 239)"
+    }
+  },
+  "A2 campo de busca da lista mostra o foco": {
+    "ok": true
+  },
+  "A3 barra de ações da 1ª mensagem não é cortada pelo topo": {
+    "ok": true,
+    "detalhe": {
+      "topo": 138,
+      "areaTopo": 124
+    }
+  },
+  "A3 mensagem comum (não fixada) abre a barra por teclado": {
+    "ok": true,
+    "detalhe": "Reagir com 😂"
+  },
+  "M alvos: ferramentas do compositor com 32px e nome do contato com 24px": {
+    "ok": true,
+    "detalhe": {
+      "compositor": 32,
+      "nomeDoContato": 24,
+      "buscaNaLista": 40
+    }
+  },
+  "M alvos: campo de busca da lista com altura de 40px": {
+    "ok": true,
+    "detalhe": {
+      "compositor": 32,
+      "nomeDoContato": 24,
+      "buscaNaLista": 40
+    }
+  },
+  "M alvos: botões da barra de ações com ao menos 28px": {
+    "ok": true,
+    "detalhe": [
+      28,
+      28,
+      28,
+      28,
+      28,
+      28,
+      28,
+      28,
+      28,
+      28
+    ]
+  },
+  "M reação rápida aparece como chip abaixo da mensagem": {
+    "ok": true
+  },
+  "M favoritar liga o estado (aria-pressed) e alterna o rótulo": {
+    "ok": true
+  },
+  "M controles sem função ficam desabilitados (com dica 'Em breve')": {
+    "ok": true,
+    "detalhe": {
+      "Encaminhar": true,
+      "Adicionar reação": true,
+      "Formatação": true,
+      "Ditar": true,
+      "Gravar áudio": true
+    }
+  },
+  "M seletor de emoji insere no campo": {
+    "ok": true
+  },
+  "M anexar arquivo cria a mensagem com o nome do arquivo": {
+    "ok": true
+  },
+  "A4 responder em grupo cita a pessoa que escreveu": {
+    "ok": true,
+    "detalhe": "Respondendo a Liana"
+  },
+  "M cada canal tem sua quantidade de membros": {
+    "ok": true,
+    "detalhe": {
+      "Grupo Voalle": "11 membros",
+      "Dev - Jornada": "5 membros",
+      "UI/UX": "3 membros",
+      "Hackthon": "9 membros",
+      "Website": "7 membros"
+    }
+  },
+  "M avatar de canal não mostra ponto de presença": {
+    "ok": true
+  },
+  "M prévia de UI/UX acompanha a última mensagem": {
+    "ok": true,
+    "detalhe": "UI UI/UX + Télcio Télcio: Valeu! Se achar algum ajuste de espaçamento, comenta direto no arquivo. 10h30"
+  },
+  "M painel: o foco entra no painel ao abrir": {
+    "ok": true,
+    "detalhe": {
+      "dentro": true,
+      "tag": "ASIDE"
+    }
+  },
+  "B tópicos: placeholder 'Pesquisar tópicos'": {
+    "ok": true
+  },
+  "B painel com título h2 e aria-label": {
+    "ok": true
+  },
+  "M painel: Esc fecha": {
+    "ok": true
+  },
+  "M painel: ao fechar o foco volta ao botão 'Mais opções'": {
+    "ok": true,
+    "detalhe": "Mais opções"
+  },
+  "B perfil é <aside> e o foco entra": {
+    "ok": true
+  },
+  "M painel: fechar pelo X também devolve o foco": {
+    "ok": true,
+    "detalhe": "Mais opções"
+  },
+  "M pesquisa: resultado mostra autor, dia/horário e destaca o termo": {
+    "ok": true,
+    "detalhe": "Pesquisar mensagens Fernando Antonio Moura Mendes N... Hoje, 10h02 Bom dia, Gabriel! Conseguiu olhar o layout da listage"
+  },
+  "M pesquisa: clicar no resultado destaca a mensagem na conversa": {
+    "ok": true
+  },
+  "M 1366: painel lateral ao lado da conversa (campo >= 400px)": {
+    "ok": true,
+    "detalhe": {
+      "campo": 420,
+      "pos": "static",
+      "wrapper": "contents"
+    }
+  },
+  "M 1280×720: painel abre sobre a conversa e o campo de texto fica legível": {
+    "ok": true,
+    "detalhe": {
+      "campo": 351,
+      "campoSemCorte": 739,
+      "sobre": true,
+      "painel": 405,
+      "dentroDaTela": true
+    }
+  },
+  "M 1024×768: painel abre sobre a conversa e o campo de texto fica legível": {
+    "ok": false,
+    "detalhe": {
+      "campo": 95,
+      "campoSemCorte": 483,
+      "sobre": true,
+      "painel": 405,
+      "dentroDaTela": true
+    }
+  },
+  "M botão 'Abrir eChat' com 32×32px": {
+    "ok": true,
+    "detalhe": {
+      "x": 1169,
+      "y": 6.5,
+      "width": 32,
+      "height": 32
+    }
+  },
+  "A6 estreito: tem 'Buscar na conversa' e 'Mais opções'": {
+    "ok": true
+  },
+  "A6 estreito: Dados do usuário ocupa o painel (413px) no lugar da conversa": {
+    "ok": true,
+    "detalhe": {
+      "larguraDialogo": 413,
+      "larguraPainel": 413,
+      "conversaVisivel": false
+    }
+  },
+  "A6 estreito: fechar o painel volta à conversa": {
+    "ok": true
+  },
+  "M estreito: 'Responder em thread' abre a thread no painel": {
+    "ok": true
+  },
+  "M estreito: escolher resultado fecha a pesquisa e destaca a mensagem": {
+    "ok": true
+  },
+  "M ao alargar o painel sem coluna aberta, a largura não salta (sem thread fantasma)": {
+    "ok": true,
+    "detalhe": 836
+  },
+  "M 1024: painel flutuante largo com coluna lateral mantém o campo de texto >= 300px": {
+    "ok": true,
+    "detalhe": {
+      "campo": 389,
+      "dialogo": 836
+    }
+  },
+  "B sem conversa aberta: texto orienta a escolher e há botão 'Nova conversa'": {
+    "ok": true
+  },
+  "M lista: busca sem resultado avisa e oferece nova conversa": {
+    "ok": true
+  },
+  "M seção 'Diretas' recolhe e expande (aria-expanded)": {
+    "ok": true,
+    "detalhe": {
+      "antes": 6,
+      "depois": 5
+    }
+  },
+  "M 'Mais opções' da lista marca todas como lidas (selo some)": {
+    "ok": true,
+    "detalhe": {
+      "antesN": 2
+    }
+  },
+  "B lista semântica (ul/li)": {
+    "ok": true,
+    "detalhe": {
+      "lang": "pt-BR",
+      "listas": 2,
+      "avatarOculto": true
+    }
+  },
+  "B área de mensagens com role=log": {
+    "ok": true
+  },
+  "B placeholder da busca da lista com contraste >= 4,5:1": {
+    "ok": true,
+    "detalhe": 5.33
+  },
+  "B lupa da lista com contraste >= 3:1": {
+    "ok": true,
+    "detalhe": 3.54
+  },
+  "B nenhuma fonte abaixo de 12px na lista e conversa": {
+    "ok": true,
+    "detalhe": 0
+  },
+  "B perfil de contato novo não mostra campos vazios ('-')": {
+    "ok": true,
+    "detalhe": "Informações do perfil AB Ana Beatriz Lima Funções user"
+  }
+}

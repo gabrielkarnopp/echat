@@ -1,0 +1,187 @@
+{
+  "dims": [
+    { "id": "aprendizado", "nome": "Aprendizado" },
+    { "id": "eficiencia", "nome": "Eficiência" },
+    { "id": "profundidade", "nome": "Profundidade" },
+    { "id": "clareza", "nome": "Clareza" },
+    { "id": "rastreabilidade", "nome": "Rastreabilidade" }
+  ],
+  "personas": [
+    {
+      "id": "ana",
+      "nome": "Ana Paula",
+      "avatar": "A",
+      "cor": "#139661",
+      "papel": "Iniciante, 6 meses de casa",
+      "contexto": "Cenário: pedir ajuda a um colega sobre um procedimento, usando o painel flutuante do eChat enquanto atende no sistema. Notebook 1366×768.",
+      "notas": { "aprendizado": 5, "eficiencia": 4, "profundidade": 3, "clareza": 4, "rastreabilidade": 4 },
+      "notasAnteriores": { "aprendizado": 4, "eficiencia": 3, "profundidade": 2, "clareza": 3, "rastreabilidade": 3 },
+      "gostou": [
+        "No painel flutuante a conversa agora tem \"Buscar na conversa\" e \"Mais opções\". \"Dados do usuário\" ocupa o painel e fechar volta para a conversa.",
+        "O que ainda não existe aparece desabilitado com a dica \"Em breve\" (Formatação, Ditar, Gravar áudio, Encaminhar, Adicionar reação). Anexar, emoji, reação rápida e Favoritar fazem algo.",
+        "Busquei um nome que não existe e a lista disse \"Nenhuma conversa encontrada\", com o botão \"Nova conversa\"."
+      ],
+      "problemas": [
+        { "sev": "M", "txt": "Abri o painel flutuante e o foco continuou no botão \"Abrir eChat\". Apertei Esc para fechar e o painel não fechou." },
+        { "sev": "B", "txt": "Abri \"Arquivos\" de uma conversa sem ter pesquisado nada e apareceu \"Nenhum resultado encontrado\". Pareceu que algo deu errado, e a conversa só não tem arquivos." },
+        { "sev": "B", "txt": "Os números dos selos de não lidas estão em 10 e 11px e são o texto menor da tela." }
+      ],
+      "frase": "Antes, botão que não funcionava me fazia achar que o erro era meu. Agora ele diz \"Em breve\" e eu sigo em frente."
+    },
+    {
+      "id": "marcos",
+      "nome": "Marcos",
+      "avatar": "M",
+      "cor": "#304A64",
+      "papel": "Atendente pleno, 5 anos",
+      "contexto": "Cenário: responder vários colegas seguidos usando o teclado sempre que der, com a página do eChat aberta. Notebook 1366×768.",
+      "notas": { "aprendizado": 4, "eficiencia": 3, "profundidade": 4, "clareza": 4, "rastreabilidade": 4 },
+      "notasAnteriores": { "aprendizado": 4, "eficiencia": 2, "profundidade": 3, "clareza": 2, "rastreabilidade": 3 },
+      "gostou": [
+        "O foco por teclado aparece: contorno sólido de 2px no item da lista, nos filtros, em \"Buscar na conversa\" e em Emoji.",
+        "Depois de 12 envios seguidos a última mensagem fica visível, e a barra de Responder, Thread e Fixar abre por teclado em qualquer mensagem.",
+        "Nos painéis laterais o foco entra no painel, Esc fecha e o foco volta ao \"Mais opções\". A área de mensagens é um role=log."
+      ],
+      "problemas": [
+        { "sev": "M", "txt": "Do item da lista até o campo de texto foram 76 paradas de Tab. Cada uma das 7 mensagens entra com a barra de ações inteira (cerca de 8 botões)." },
+        { "sev": "M", "txt": "O painel flutuante não recebe o foco ao abrir e Esc não o fecha. Só os painéis laterais fazem isso." },
+        { "sev": "B", "txt": "A lista e a conversa não têm título nem região nomeada, e não há como pular direto para a conversa." }
+      ],
+      "frase": "O foco agora aparece e eu confio no teclado. Mas são 76 Tabs até o campo de texto, e eu preciso de um atalho."
+    },
+    {
+      "id": "ricardo",
+      "nome": "Ricardo",
+      "avatar": "R",
+      "cor": "#C48A00",
+      "papel": "Especialista técnico N2, 8 anos",
+      "contexto": "Cenário: acompanhar o canal de um incidente de fibra, responder a uma pessoa específica e, depois, achar o que foi dito e por quem. Notebook 1366×768.",
+      "notas": { "aprendizado": 4, "eficiencia": 4, "profundidade": 3, "clareza": 4, "rastreabilidade": 4 },
+      "notasAnteriores": { "aprendizado": 3, "eficiencia": 3, "profundidade": 3, "clareza": 2, "rastreabilidade": 1 },
+      "gostou": [
+        "Respondi a mensagem da Liana no Grupo Voalle e o campo mostrou \"Respondendo a Liana\", o autor certo.",
+        "Todas as mensagens têm horário (10h02, 10h06...) e há o separador \"Hoje\".",
+        "A pesquisa mostra autor, \"Hoje, 10h02\" e o termo destacado, e clicar no resultado leva à mensagem. Cada canal tem seus membros (11, 5, 3, 9 e 7) e o avatar do canal não mostra mais presença."
+      ],
+      "problemas": [
+        { "sev": "B", "txt": "A lista mostra 10h30 em todas as conversas, mas a última mensagem do Fernando é das 10h26 e a do UI/UX também. O horário da lista não é o da última mensagem." },
+        { "sev": "B", "txt": "O selo de não lidas continua no ícone \"Elleven\" (EL) do trilho, e o do eChat não mostra selo. Não sei se é de propósito." }
+      ],
+      "frase": "Agora eu consigo provar quem disse o quê e quando. Só estranhei a lista dizer 10h30 quando a última mensagem é de 10h26."
+    },
+    {
+      "id": "patricia",
+      "nome": "Patrícia",
+      "avatar": "P",
+      "cor": "#B04A8F",
+      "papel": "Atendente sênior de retenção, 7 anos",
+      "contexto": "Cenário: alternar entre três conversas durante uma negociação de cancelamento, fixar o que foi combinado e conseguir reencontrar depois. Notebook 1366×768.",
+      "notas": { "aprendizado": 4, "eficiencia": 3, "profundidade": 4, "clareza": 4, "rastreabilidade": 3 },
+      "notasAnteriores": { "aprendizado": 3, "eficiencia": 2, "profundidade": 3, "clareza": 3, "rastreabilidade": 2 },
+      "gostou": [
+        "O rascunho fica guardado por conversa: a prévia da lista mostra \"Rascunho: estou digitando isto\" e o texto volta quando eu reabro a conversa.",
+        "Ao enviar, a prévia e o horário da lista atualizam e a conversa sobe para o topo da seção.",
+        "A seção \"Diretas\" recolhe e expande, e \"Mais opções\" da lista marca todas como lidas."
+      ],
+      "problemas": [
+        { "sev": "M", "txt": "Com o perfil aberto numa tela de 1024px o painel cobre a conversa e sobram 112px de coluna e 95px de campo de texto visíveis. Continuo sem conseguir escrever com o painel aberto." },
+        { "sev": "B", "txt": "Em \"Arquivos\", numa conversa sem arquivos, aparece \"Nenhum resultado encontrado\" sem eu ter pesquisado nada." },
+        { "sev": "B", "txt": "O horário da lista (10h30) não bate com o da última mensagem (10h26). Para reencontrar o que foi combinado eu confio nesse horário." }
+      ],
+      "frase": "Eu troco de conversa o tempo todo, e agora o chat guarda o que eu escrevia. Mas em janela pequena o painel ainda me tira o campo de texto."
+    }
+  ],
+  "problemas": [
+    {
+      "sev": "M",
+      "titulo": "A 1024px o painel lateral cobre a conversa e sobram 95px de campo de texto",
+      "quem": "Patrícia, Marcos",
+      "evidencia": "Largura do campo de texto visível com Dados do usuário aberto: 1920 → 974px; 1366 → 420px (painel ao lado); 1280 → 351px (eram 334px); 1024 → 95px (eram 78px; coluna da conversa com 112px; captura 17). O painel passou a abrir sobre a conversa abaixo de 1366px, mas a lista de conversas continua ocupando a esquerda, então o ganho de espaço é pequeno. A medida de 483px (largura do campo por baixo do painel) engana: parte dele fica coberta. No painel flutuante largo a 1024px melhorou (campo de 140 para 389px).",
+      "sugestao": "Abaixo de cerca de 1300px esconder a lista enquanto o painel estiver aberto, ou fazer o painel ocupar a coluna inteira da conversa com botão \"Voltar\", como já acontece no painel flutuante estreito."
+    },
+    {
+      "sev": "M",
+      "titulo": "São 76 paradas de Tab do item da lista até o campo de texto",
+      "quem": "Marcos",
+      "evidencia": "Cada mensagem expõe a barra de ações inteira ao teclado: Reagir com 😂, 😊, 👍, 🎉, Responder, Responder em thread, Favoritar e Fixar. Com 7 mensagens são 76 paradas até \"Digite uma mensagem…\" (rodada anterior: a barra só abria nas fixadas). Também há \"Redimensionar chat\" como parada antes do campo.",
+      "sugestao": "Navegar entre mensagens com setas (um único tabindex) e abrir a barra só na mensagem focada, ou oferecer um atalho/link \"Ir para o campo de mensagem\"."
+    },
+    {
+      "sev": "M",
+      "titulo": "O painel flutuante não recebe o foco ao abrir e Esc não o fecha",
+      "quem": "Marcos, Ana",
+      "evidencia": "Ao abrir o painel flutuante o foco continua em \"Abrir eChat\" e, com o painel aberto, Esc não o fecha. ChatPanel.tsx declara role=\"dialog\" mas não trata Esc nem move o foco; esse cuidado só existe nos painéis laterais (useChatSidePanel). Igual à rodada anterior.",
+      "sugestao": "Levar o foco para o título ou o campo de busca ao abrir, fechar com Esc e devolver o foco ao botão \"Abrir eChat\"."
+    },
+    {
+      "sev": "B",
+      "titulo": "Arquivos de uma conversa sem arquivos diz \"Nenhum resultado encontrado\"",
+      "quem": "Ana, Patrícia",
+      "evidencia": "No painel Arquivos de Fernando, sem termo pesquisado e com o filtro \"Todos\", o painel mostra \"Nenhum resultado encontrado\" (captura 10). Os dados de Arquivos vêm de mocks, mas o texto é o mesmo para \"não há arquivos\" e \"a pesquisa não achou nada\".",
+      "sugestao": "Mostrar \"Esta conversa ainda não tem arquivos\" quando não há pesquisa e deixar \"Nenhum resultado\" para quando há termo."
+    },
+    {
+      "sev": "B",
+      "titulo": "O horário da lista não é o da última mensagem",
+      "quem": "Ricardo, Patrícia",
+      "evidencia": "Todas as conversas mostram 10h30 na lista (captura 06). A última mensagem de Fernando é das 10h26 e a de UI/UX + Télcio também (medidas.lista.previaXUltima). Depois de enviar, o horário atualiza para o real (11h00), então o erro está no horário fixo dos dados de exemplo.",
+      "sugestao": "Derivar o horário da lista da última mensagem da conversa, o mesmo caminho que já atualiza a prévia ao enviar."
+    },
+    {
+      "sev": "B",
+      "titulo": "Sobram fontes pequenas, um alvo de 20px e um contraste baixo",
+      "quem": "Ana",
+      "evidencia": "Os selos de não lidas têm 10 e 11px (e o texto \"LOGO\" do cabeçalho do host, 9px). \"Redimensionar chat\" tem 20px de altura. O ícone de Enviar desabilitado tem 3,47:1 de contraste. O restante da rodada anterior passou: placeholder da busca 5,33:1, lupa 3,54:1, hora e prévia 8,86:1.",
+      "sugestao": "Subir os selos para 12px, dar 24px ao menos à área de arrastar do redimensionar e usar #6F8BA8 ou mais escuro no ícone desabilitado."
+    },
+    {
+      "sev": "B",
+      "titulo": "Lista e conversa sem título nem região nomeada",
+      "quem": "Marcos",
+      "evidencia": "Há 0 títulos h1 a h3 fora dos painéis laterais. O que existe: role=log na conversa (1), duas listas semânticas, aside no perfil e h2 nos painéis. Há 1 main e 1 nav, e 0 aria-live além do role=log.",
+      "sugestao": "Dar nome (aria-label) à lista e à conversa e um h2, ainda que visualmente oculto, para a navegação por títulos do leitor de tela."
+    },
+    {
+      "sev": "B",
+      "titulo": "Para confirmar com o design: o selo de não lidas está no ícone \"Elleven\"",
+      "quem": "Ricardo",
+      "evidencia": "Na página cheia o selo vermelho com o total de não lidas do eChat aparece no ícone EL do trilho, e o ícone do eChat não mostra selo (usePageEchat passa badge: list.unreadTotal para o app elleven). Igual à rodada anterior.",
+      "sugestao": "Confirmar no Figma se o selo é do eChat. Se for, mover para o ícone certo."
+    }
+  ],
+  "anterior": [
+    { "sev": "A", "titulo": "A conversa não rola até a mensagem nova", "status": "corrigido", "nota": "Depois de 12 envios a rolagem fica no fim (758 de 758px) e Website Voalle abre no fim (149 de 149px)." },
+    { "sev": "A", "titulo": "O foco do teclado não aparece em lista, filtros e ícones", "status": "corrigido", "nota": "Contorno sólido de 2px em item da lista, filtro, \"Buscar na conversa\" e Emoji." },
+    { "sev": "A", "titulo": "Barra de ações só abre no mouse e sai cortada na 1ª mensagem", "status": "parcial", "nota": "Abre por teclado e não é cortada (topo 138px, área 124px), mas até o campo de texto são 76 paradas de Tab." },
+    { "sev": "A", "titulo": "Responder em grupo cita o nome do grupo, não o autor", "status": "corrigido", "nota": "Mostra \"Respondendo a Liana\"." },
+    { "sev": "A", "titulo": "A conversa não mostra horário nem dia", "status": "corrigido", "nota": "Todas as mensagens têm horário (HHhMM) e há o separador \"Hoje\"." },
+    { "sev": "A", "titulo": "Painel flutuante de 413px sem busca, menu e perfil", "status": "corrigido", "nota": "Tem \"Buscar na conversa\" e \"Mais opções\"; Dados do usuário ocupa o painel e fechar volta à conversa." },
+    { "sev": "M", "titulo": "O rascunho some ao trocar de conversa", "status": "corrigido", "nota": "Rascunho por conversa, com \"Rascunho:\" na prévia da lista." },
+    { "sev": "M", "titulo": "A lista não acompanha o que acontece na conversa", "status": "corrigido", "nota": "Prévia, horário e ordem atualizam ao enviar. O horário fixo das conversas não enviadas segue errado (problema B)." },
+    { "sev": "M", "titulo": "Controles que parecem ativos e não fazem nada", "status": "corrigido", "nota": "Reação rápida, Favoritar, Anexar (abre o seletor de arquivos) e Emoji funcionam; o resto fica desabilitado com dica \"Em breve\". As seções recolhem e \"Mais opções\" da lista abre um menu." },
+    { "sev": "M", "titulo": "Os painéis laterais espremem a conversa em janelas menores", "status": "parcial", "nota": "No painel flutuante largo a 1024px o campo foi de 140 para 389px. Na página cheia sobram 351px a 1280 (eram 334) e 95px a 1024 (eram 78)." },
+    { "sev": "M", "titulo": "Responder em thread no painel estreito não faz nada", "status": "corrigido", "nota": "A thread abre no painel e a largura não salta sem coluna aberta." },
+    { "sev": "M", "titulo": "Painéis laterais não cuidam do foco nem aceitam Esc", "status": "parcial", "nota": "Nos painéis laterais o foco entra, Esc fecha e o foco volta. O painel flutuante em si não recebe o foco nem fecha com Esc." },
+    { "sev": "M", "titulo": "A pesquisa não diz quem falou, quando, nem leva à mensagem", "status": "corrigido", "nota": "Resultado com autor, \"Hoje, 10h02\" e termo destacado; clicar leva à mensagem." },
+    { "sev": "M", "titulo": "A lista não avisa quando a busca não acha nada", "status": "corrigido", "nota": "Mostra \"Nenhuma conversa encontrada\" e o botão \"Nova conversa\"." },
+    { "sev": "M", "titulo": "Todo canal tem 7 membros e mostra presença", "status": "corrigido", "nota": "11, 5, 3, 9 e 7 membros e nenhum ponto de presença no avatar do canal." },
+    { "sev": "M", "titulo": "Alvos de clique pequenos nas ações mais usadas", "status": "corrigido", "nota": "Compositor 32px, nome do contato 24px, busca da lista 40px, barra de ações 28px e \"Abrir eChat\" 32px." },
+    { "sev": "B", "titulo": "Fontes de 10px e contrastes baixos", "status": "parcial", "nota": "Placeholder 5,33:1, lupa 3,54:1 e filtros em 12px. Ficam os selos de não lidas em 10 e 11px e o Enviar desabilitado em 3,47:1." },
+    { "sev": "B", "titulo": "Painel Tópicos pede \"Pesquisar arquivos\"", "status": "corrigido", "nota": "O campo diz \"Pesquisar tópicos\"." },
+    { "sev": "B", "titulo": "O perfil de contato novo mostra \"-\" em seis campos", "status": "corrigido", "nota": "0 campos com traço." },
+    { "sev": "B", "titulo": "Sem conversa aberta, a tela manda enviar uma mensagem", "status": "corrigido", "nota": "Diz \"Escolha uma conversa na lista ou comece uma nova\" e oferece \"Nova conversa\"." },
+    { "sev": "B", "titulo": "Pouca estrutura para leitor de tela", "status": "parcial", "nota": "Há role=log, listas ul/li, perfil em aside e h2 nos painéis. Lista e conversa seguem sem título ou região nomeada." },
+    { "sev": "B", "titulo": "Selo de não lidas no ícone \"Elleven\"", "status": "pendente", "nota": "O selo continua no ícone EL; depende de confirmação com o design." }
+  ],
+  "funciona": [
+    "A conversa abre no fim e acompanha as mensagens novas: depois de 12 envios seguidos a última mensagem fica visível (rolagem 758 de 758px).",
+    "O foco por teclado é visível (contorno de 2px) e a barra de ações da mensagem abre por teclado e não é cortada no topo.",
+    "Todas as mensagens têm horário, há separador \"Hoje\" e a resposta em grupo cita o autor certo (\"Respondendo a Liana\").",
+    "Rascunho por conversa, prévia e horário que atualizam ao enviar e conversa que sobe para o topo da seção.",
+    "Os controles sem função ficam desabilitados com a dica \"Em breve\"; reação rápida, Favoritar, Anexar e Emoji funcionam.",
+    "Os painéis laterais recebem o foco, fecham com Esc e devolvem o foco; a pesquisa mostra autor, horário e destaque e leva à mensagem.",
+    "O painel flutuante de 413px tem busca e menu de painéis, e a thread abre sem estado escondido.",
+    "Alvos de 28 a 40px, fontes de 12px e contraste do placeholder (5,33:1) e da lupa (3,54:1) dentro do esperado.",
+    "O modal Nova conversa manteve as correções da primeira rodada: 35 de 35 verificações passam."
+  ]
+}

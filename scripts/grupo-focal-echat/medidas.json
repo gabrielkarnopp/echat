@@ -1,0 +1,186 @@
+{
+  "entrada": {
+    "alvoPx": {
+      "w": 24,
+      "h": 24
+    },
+    "ariaLabel": "Nova conversa",
+    "title": null,
+    "temTooltipVisivelAoFoco": false,
+    "atalhoCtrlK": false
+  },
+  "direta-1920x1080": {
+    "viewport": {
+      "w": 1920,
+      "h": 1080
+    },
+    "modal": {
+      "w": 851,
+      "h": 988
+    },
+    "confirmBottom": 986,
+    "confirmVisible": true,
+    "paginationVisible": true,
+    "scrollRegion": {
+      "clientH": 780,
+      "scrollH": 780
+    }
+  },
+  "direta-1366x768": {
+    "viewport": {
+      "w": 1366,
+      "h": 768
+    },
+    "modal": {
+      "w": 851,
+      "h": 736
+    },
+    "confirmBottom": 704,
+    "confirmVisible": true,
+    "paginationVisible": false,
+    "scrollRegion": {
+      "clientH": 528,
+      "scrollH": 780
+    }
+  },
+  "direta-1024x768": {
+    "viewport": {
+      "w": 1024,
+      "h": 768
+    },
+    "modal": {
+      "w": 851,
+      "h": 736
+    },
+    "confirmBottom": 704,
+    "confirmVisible": true,
+    "paginationVisible": false,
+    "scrollRegion": {
+      "clientH": 528,
+      "scrollH": 780
+    }
+  },
+  "direta": {
+    "focoAoAbrir": "presentation",
+    "confirmaDesabilitadoSemSelecao": true,
+    "motivoDoBloqueio": {
+      "title": null,
+      "describedby": null,
+      "textoVizinho": "Cancelar Selecionar"
+    },
+    "duploCliqueConfirma": false,
+    "enterNaLinhaConfirma": false
+  },
+  "contraste": {
+    "placeholderBusca": {
+      "ratio": 2.68,
+      "fg": "rgb(158, 158, 158)",
+      "alpha": 1,
+      "bg": "rgb(255,255,255)"
+    },
+    "botaoDesabilitado": {
+      "ratio": 21,
+      "fg": "rgba(0, 0, 0, 0.26)",
+      "alpha": 0.26,
+      "bg": "rgb(255,255,255)"
+    },
+    "registrosPorPagina": {
+      "ratio": 8.86,
+      "fg": "rgb(74, 74, 74)",
+      "alpha": 1,
+      "bg": "rgb(255,255,255)"
+    }
+  },
+  "decorativos": {
+    "colunaGerente": {
+      "tag": "div",
+      "role": null,
+      "cursor": "auto",
+      "tabindex": null,
+      "temSeta": true
+    },
+    "registrosPorPagina": {
+      "tag": "div",
+      "role": null,
+      "cursor": "auto",
+      "tabindex": null,
+      "temSeta": true
+    }
+  },
+  "busca": {
+    "semResultado": true,
+    "linhasParaAna": 1,
+    "enterNaBuscaFechaModal": false
+  },
+  "teclado": {
+    "paradasDeTabNoModal": 13,
+    "saiuDoModal": false,
+    "primeiras": [
+      "Fechar",
+      "Conversa direta",
+      "Buscar por usuários",
+      "Selecionar Ana Beatriz Lima",
+      "Selecionar Bruno Carvalho",
+      "Selecionar Camila Duarte"
+    ],
+    "setasTrocamAba": "false"
+  },
+  "grupo-1366x768": {
+    "viewport": {
+      "w": 1366,
+      "h": 768
+    },
+    "modal": {
+      "w": 851,
+      "h": 736
+    },
+    "confirmBottom": 704,
+    "confirmVisible": true,
+    "paginationVisible": null,
+    "scrollRegion": {
+      "clientH": 528,
+      "scrollH": 1424
+    }
+  },
+  "canal-1366x768": {
+    "viewport": {
+      "w": 1366,
+      "h": 768
+    },
+    "modal": {
+      "w": 851,
+      "h": 736
+    },
+    "confirmBottom": 704,
+    "confirmVisible": true,
+    "paginationVisible": null,
+    "scrollRegion": {
+      "clientH": 528,
+      "scrollH": 1486
+    }
+  },
+  "onde": {
+    "opcoes": 1
+  },
+  "grupo": {
+    "contadorDeSelecionados": false,
+    "chipsDosEscolhidos": false,
+    "aposTrocarDeAba": {
+      "nomeMantido": true,
+      "selecionadosMantidos": 0
+    },
+    "escComDadosPreenchidos": {
+      "fechouSemConfirmar": true
+    },
+    "dadosApósReabrir": "(vazio)"
+  },
+  "criacao": {
+    "apareceNaLista": true,
+    "textoDoItem": "QD Queda de fibra - Zona Sul Acompanhamento do incidente de fibra 16h01",
+    "feedbackDeSucesso": true,
+    "botoesDeDetalhe": 2
+  },
+  "painel": {
+    "botaoAbrirEncontrado": true
+  }
+}

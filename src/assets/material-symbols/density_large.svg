@@ -1,0 +1,10 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="density_large">
+<mask id="mask0_0_163" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="20" height="20">
+<rect id="Bounding box" width="20" height="20" fill="white"/>
+</mask>
+<g mask="url(#mask0_0_163)">
+<path id="density_large_2" d="M2.5 17.5V15.8333H17.5V17.5H2.5ZM2.5 4.16667V2.5H17.5V4.16667H2.5Z" fill="white"/>
+</g>
+</g>
+</svg>

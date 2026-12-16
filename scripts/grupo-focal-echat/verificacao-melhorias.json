@@ -1,0 +1,221 @@
+{
+  "geometria1366": {
+    "direta": {
+      "modalH": 704,
+      "confirmVisible": true,
+      "paginationVisible": true,
+      "bodyScrolls": false,
+      "bodyScroll": {
+        "clientH": 520,
+        "scrollH": 520
+      },
+      "linhasVisiveisNaLista": 5
+    },
+    "grupo": {
+      "modalH": 704,
+      "confirmVisible": true,
+      "paginationVisible": true,
+      "bodyScrolls": false,
+      "bodyScroll": {
+        "clientH": 520,
+        "scrollH": 520
+      },
+      "linhasVisiveisNaLista": 5
+    },
+    "canal": {
+      "modalH": 704,
+      "confirmVisible": true,
+      "paginationVisible": true,
+      "bodyScrolls": false,
+      "bodyScroll": {
+        "clientH": 520,
+        "scrollH": 520
+      },
+      "linhasVisiveisNaLista": 5
+    }
+  },
+  "A2 direta 1366: paginação e botão visíveis sem rolar": {
+    "ok": true,
+    "detalhe": {
+      "modalH": 704,
+      "confirmVisible": true,
+      "paginationVisible": true,
+      "bodyScrolls": false,
+      "bodyScroll": {
+        "clientH": 520,
+        "scrollH": 520
+      },
+      "linhasVisiveisNaLista": 5
+    }
+  },
+  "A2 grupo 1366: botão visível e a lista mostra ao menos 2 linhas": {
+    "ok": true,
+    "detalhe": {
+      "modalH": 704,
+      "confirmVisible": true,
+      "paginationVisible": true,
+      "bodyScrolls": false,
+      "bodyScroll": {
+        "clientH": 520,
+        "scrollH": 520
+      },
+      "linhasVisiveisNaLista": 5
+    }
+  },
+  "A2 canal 1366: botão visível e a lista mostra ao menos 2 linhas": {
+    "ok": true,
+    "detalhe": {
+      "modalH": 704,
+      "confirmVisible": true,
+      "paginationVisible": true,
+      "bodyScrolls": false,
+      "bodyScroll": {
+        "clientH": 520,
+        "scrollH": 520
+      },
+      "linhasVisiveisNaLista": 5
+    }
+  },
+  "Figma: 'Onde' sempre visível; filtro de setor só na conversa direta": {
+    "ok": true,
+    "detalhe": {
+      "comboboxes": 1
+    }
+  },
+  "Figma: coluna 'Usuários' (sem 'Gerente')": {
+    "ok": true
+  },
+  "1920: conversa direta com paginação e botão visíveis": {
+    "ok": true,
+    "detalhe": {
+      "modalH": 820,
+      "confirmVisible": true,
+      "paginationVisible": true,
+      "bodyScrolls": false,
+      "bodyScroll": {
+        "clientH": 636,
+        "scrollH": 636
+      },
+      "linhasVisiveisNaLista": 6
+    }
+  },
+  "B1 botão de entrada com 40px": {
+    "ok": true,
+    "detalhe": {
+      "w": 40,
+      "h": 40
+    }
+  },
+  "B1 tooltip ao passar o mouse mostra o atalho": {
+    "ok": true,
+    "detalhe": "Nova conversa (Alt+N)"
+  },
+  "B1 tooltip ao focar por teclado mostra o atalho": {
+    "ok": true,
+    "detalhe": "Nova conversa (Alt+N)"
+  },
+  "M-teclado: Alt+N abre o modal": {
+    "ok": true
+  },
+  "M-teclado: foco inicial na busca": {
+    "ok": true,
+    "detalhe": "Buscar por usuários"
+  },
+  "M-teclado: Enter na busca com um resultado inicia a conversa": {
+    "ok": true
+  },
+  "M-teclado: conversa criada aparece aberta": {
+    "ok": true
+  },
+  "M-teclado: duplo clique na pessoa inicia a conversa": {
+    "ok": true
+  },
+  "M-teclado: 1º Enter escolhe e 2º Enter confirma": {
+    "ok": true,
+    "detalhe": {
+      "aindaAbertoAposPrimeiro": true
+    }
+  },
+  "B3 seta → troca a aba (selectionFollowsFocus)": {
+    "ok": true
+  },
+  "focoAoTrocarParaGrupo": "Nome do grupo",
+  "A3 direta: botão 'Iniciar conversa' desabilitado com dica": {
+    "ok": true,
+    "detalhe": "Escolha uma pessoa para conversar."
+  },
+  "A3 grupo sem nome: botão 'Selecionar' e dica pede o nome": {
+    "ok": true,
+    "detalhe": "Dê um nome para continuar."
+  },
+  "A3 grupo com nome e sem pessoas: dica pede pessoas": {
+    "ok": true,
+    "detalhe": "Escolha ao menos uma pessoa."
+  },
+  "A3 canal: botão 'Selecionar'": {
+    "ok": true
+  },
+  "M3 rodapé '3 registros selecionados'": {
+    "ok": true
+  },
+  "M3 chips dos 3 escolhidos": {
+    "ok": true,
+    "detalhe": {
+      "chips": 3
+    }
+  },
+  "M3 remover pelo chip desmarca a pessoa": {
+    "ok": true
+  },
+  "M2 trocar Grupo↔Canal mantém nome e seleção": {
+    "ok": true,
+    "detalhe": {
+      "selecionados": 2,
+      "nome": "Retenção Sul"
+    }
+  },
+  "M1 Esc com dados pede confirmação em vez de fechar": {
+    "ok": true,
+    "detalhe": "Descartar o que foi preenchido?\nContinuar editando\nDescartar"
+  },
+  "M1 'Continuar editando' preserva o formulário": {
+    "ok": true
+  },
+  "M1 'Descartar' fecha o modal": {
+    "ok": true
+  },
+  "M1 após descartar o formulário volta vazio": {
+    "ok": true
+  },
+  "M1 sem dados, Esc fecha direto": {
+    "ok": true
+  },
+  "A1 cabeçalho mostra 3 membros (criador + 2 escolhidos)": {
+    "ok": true,
+    "detalhe": "3 membros"
+  },
+  "A1 detalhes listam os escolhidos e não a lista padrão": {
+    "ok": true,
+    "detalhe": {
+      "nomes": true,
+      "semPadrao": true
+    }
+  },
+  "M6 linha mostra cargo e setor": {
+    "ok": true,
+    "detalhe": "Bruno Carvalho | Especialista N2 · Fibra"
+  },
+  "M6 há indicador de presença online": {
+    "ok": true
+  },
+  "M6 filtro por setor 'Fibra' reduz a lista (4 pessoas)": {
+    "ok": true,
+    "detalhe": {
+      "linhas": 4
+    }
+  },
+  "B2 placeholder com contraste >= 4,5:1": {
+    "ok": true,
+    "detalhe": 4.61
+  }
+}
